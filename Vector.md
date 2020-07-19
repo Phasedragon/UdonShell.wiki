@@ -12,6 +12,10 @@ A vector can be defined in many different ways. The syntax is similar to definin
 
 * Raw coordinates (number,number,number)
 
+
+***
+For convenience, raw coordinates can be defined as simply as `0,10,0` however they must be surrounded by parentheses if you want to include a negative sign, like so `(0,0,-10)`
+
 ***
 
 note that in the case of defining a vector, @s is referring to each person who is receiving the command individually. That means if you use the command
@@ -35,4 +39,4 @@ will teleport everyone to 5 meters above the red location.
 
 `teleport @s red+blue/2`
 
-will 
+will teleport yourself to the half way point between red and blue.
