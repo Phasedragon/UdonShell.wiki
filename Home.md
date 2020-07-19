@@ -2,7 +2,7 @@ Welcome to the VTools wiki!
 
 VTools is a powerful runtime commmand interpreter that allows you to construct and execute functions on the fly.
 
-Commands are made up of one or more functions. Each function accepts a different set of arguments in order to specify what you want to happen. When a command includes multiple functions, it is a sequence.
+Commands are made up of one or more [function](https://github.com/Phasedragon/VTools/wiki/Functions). Each [function](https://github.com/Phasedragon/VTools/wiki/Functions) accepts a different set of [arguments](https://github.com/Phasedragon/VTools/wiki/Arguments) in order to specify what you want to happen. When a command includes multiple functions, it is a [sequence](https://github.com/Phasedragon/VTools/wiki/Sequences).
 
 [Functions](https://github.com/Phasedragon/VTools/wiki/Functions)
 
