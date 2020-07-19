@@ -20,7 +20,7 @@ Used to define floats, ints, and combined together to make a vector.
 
 Used in the roll command to define a number of dice and their values. 
 
-Example: `2d10`
+Example: `roll 2d10`
 
 * avatarID
 
