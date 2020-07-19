@@ -121,6 +121,8 @@ example: `tp 0,t5,0` teleports the player to a location between 0,0,0 and 0,5,0 
 
 Modulo is an operation which divides A (dividend) by B (divisor) and returns the remainder. It can be used in functions where you want something to change over time but continually loop.
 
+***
+
 * [Variable](https://github.com/Phasedragon/VTools/wiki/Set-and-Send)
 
 Used to define the name of the variable you want to set in the set command.
