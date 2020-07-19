@@ -12,6 +12,8 @@ A target can be defined with
 
 * `@L` late joiners
 
+* `@O` all ops
+
 * `@F` [focused players](https://github.com/Phasedragon/VTools/wiki/Focus)
 
 * [Target Selectors](https://github.com/Phasedragon/VTools/wiki/Target-Selectors)
