@@ -19,9 +19,11 @@ Used to define the name of the variable you want to set in the set command.
 
 Used to define command you want to send in the send command.
 
-* Dice `(number)d(number)` 
+* Dice
 
 Used in the roll command to define a number of dice and their values. 
+
+`(number)d(number)`
 
 Example: `roll 2d10` will roll 2 10-sided dice.
 
@@ -33,12 +35,14 @@ Example: `avatar @a avtr_44c0a091-8a98-4467-af04-a2f6110391ae` will turn everyon
 
 note that the [alias](https://github.com/Phasedragon/VTools/wiki/Aliases) feature is very useful for avatarIDs so that you don't have to copy and paste the ID every time.
 
-* Color `(number),(number),(number),(number)`
+* Color
 
-Used in the logcolor command to change the color of text. Last number is optional
+Used in the logcolor command to change the color of text
+
+`(number),(number),(number),(number)`
 
 Numbers are clamped between 0 (minimum) and 1 (maximum)
 
-the four numbers define red, green, blue, and opacity respectively.
+the four numbers define red, green, blue, and opacity respectively. The last number is optional, and if left blank will default to 1.
 
 Example: `logcolor 1,0,0,1` will turn the log red.
