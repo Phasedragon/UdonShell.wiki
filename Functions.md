@@ -4,6 +4,8 @@ Capitalization does not matter.
 
 Text surrounded by parentheses indicate the type of argument required by the function. Some functions offer alternative sets of arguments, also known as overloads. For example if you execute the tp function with two arguments, it will interpret the first argument as a target and the second argument as a vector. But if you execute it with one argument, it will interpret that as a vector and the target will be the person executing the command.
 
+Commands can be preceded by [command selectors](https://github.com/Phasedragon/VTools/wiki/Command-selectors) in order to choose who you want to send the command to.
+
 * tp ([target](https://github.com/Phasedragon/VTools/wiki/Targets)) ([vector](https://github.com/Phasedragon/VTools/wiki/Vectors))
 
 * tp ([vector](https://github.com/Phasedragon/VTools/wiki/Vectors))
@@ -55,8 +57,3 @@ Text surrounded by parentheses indicate the type of argument required by the fun
 * [setalias (aliastype) (aliasname) (aliascontents)]](https://github.com/Phasedragon/VTools/wiki/Aliases)
 
 * focus ([target](https://github.com/Phasedragon/VTools/wiki/Targets))
-
-
-
-***
-Functions can be preceded by [command selectors](https://github.com/Phasedragon/VTools/wiki/Command-selectors) in order to choose who you want to send the command to.
