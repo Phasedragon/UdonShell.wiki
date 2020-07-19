@@ -20,13 +20,13 @@ Used to define floats, ints, and combined together to make a vector.
 
 Used in the roll command to define a number of dice and their values. 
 
-Example: `roll 2d10`
+Example: `roll 2d10` will roll 2 10-sided dice.
 
 * avatarID
 
 Used in the avatar command to define what avatar you want the player to switch to.
 
-Example: `avatar @a avtr_44c0a091-8a98-4467-af04-a2f6110391ae` will turn everyone into a brush
+Example: `avatar @a avtr_44c0a091-8a98-4467-af04-a2f6110391ae` will turn everyone into a brush.
 
 note that the [alias](https://github.com/Phasedragon/VTools/wiki/Aliases) feature is very useful for avatarIDs so that you don't have to copy and paste the ID every time.
 
@@ -44,4 +44,4 @@ The third number determines the blue component
 
 The fourth number determines the alpha component
 
-Example: `logcolor 1,0,0,1` will 
+Example: `logcolor 1,0,0,1` will turn the log red.
