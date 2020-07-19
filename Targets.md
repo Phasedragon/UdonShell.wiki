@@ -30,3 +30,6 @@ Multiple targets can be added or subtracted together in order to fine tune exact
 ***
 In the case of defining a target, @s refers to the person executing the command. Unlike when defining a [vector](https://github.com/Phasedragon/VTools/wiki/Vectors) it is functionally identical to @e when defining a target.
 
+`tp @s red` will teleport you to the red location
+
+`tp @e red` will also teleport you to the red location
