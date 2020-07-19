@@ -6,6 +6,6 @@ Commands are made up of one or more functions. Each function accepts a different
 
 [Functions](https://github.com/Phasedragon/VTools/wiki/Functions)
 
-Arguments
+[Arguments](https://github.com/Phasedragon/VTools/wiki/Arguments)
 
-Sequences
+[Sequences](https://github.com/Phasedragon/VTools/wiki/Sequences)
