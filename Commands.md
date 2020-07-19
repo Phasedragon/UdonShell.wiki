@@ -1,6 +1,7 @@
 This is a list of all available commands
 
 tp
+
 velocity
 velocitytoward
 listplayers
