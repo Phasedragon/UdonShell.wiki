@@ -1,5 +1,5 @@
 Welcome to the VTools wiki!
 
-Commands
+[Functions](https://github.com/Phasedragon/VTools/wiki/Functions)
 
 Arguments
