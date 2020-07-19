@@ -40,3 +40,23 @@ will teleport everyone to 5 meters above the red location.
 `teleport @s red+blue/2`
 
 will teleport yourself to the half way point between red and blue.
+
+
+***
+Space modifiers can be used to define the space that raw coordinates work within.
+
+* ~ will be relative to the position
+* # will be relative to the rotation
+* ^ will be relative to both position and rotation
+
+`@e^0,0,10`
+
+Will define a position 10 meters straight ahead of where the executor of the command is looking.
+
+`tp @a ~0,10,0`
+
+The left side is left blank, so it will default to the person receiving the command, just like @s. This command will teleport everyone 10 meters directly upwards relative to their current position.
+
+`velocity #0,0,20`
+
+The # space modifier rotates the coordinates by the defined target's rotation. This command would launch the player 20 meters per second in the direction that player is facing.
