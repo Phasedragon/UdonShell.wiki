@@ -1,4 +1,4 @@
-Numbers can be defined as simply as 2.4 or 50, but they also include some extra features in order to construct more complicated commands.
+A number is an [argument](https://github.com/Phasedragon/VTools/wiki/Arguments) that can be defined as simply as 2.4 or 50, but they also include some extra features in order to construct more complicated commands.
 
 * `r(number):(number)` returns a random number using the two numbers as a minimum and maximum.
 
