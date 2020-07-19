@@ -30,7 +30,7 @@ Text surrounded by parentheses indicate the type of argument required by the fun
 
 * gravity ([target](https://github.com/Phasedragon/VTools/wiki/Targets)) ([number](https://github.com/Phasedragon/VTools/wiki/Numbers))
 
-* roll (dice)
+* roll ([dice](https://github.com/Phasedragon/VTools/wiki/Arguments))
 
 * [send (target) (command)](https://github.com/Phasedragon/VTools/wiki/Set-and-Send)
 
@@ -40,7 +40,7 @@ Text surrounded by parentheses indicate the type of argument required by the fun
 
 * [set (variable) (value)](https://github.com/Phasedragon/VTools/wiki/Set-and-Send)
 
-* logcolor (color)
+* logcolor ([color](](https://github.com/Phasedragon/VTools/wiki/Arguments)))
 
 * paralyze ([target](https://github.com/Phasedragon/VTools/wiki/Targets))
 
@@ -50,8 +50,8 @@ Text surrounded by parentheses indicate the type of argument required by the fun
 
 * unban ([target](https://github.com/Phasedragon/VTools/wiki/Targets))
 
-* avatar ([target](https://github.com/Phasedragon/VTools/wiki/Targets)) (avatarID)
+* avatar ([target](https://github.com/Phasedragon/VTools/wiki/Targets)) ([avatarID](](https://github.com/Phasedragon/VTools/wiki/Arguments)))
 
-* setalias (aliastype) (aliasname) (aliascontents)
+* [setalias (aliastype) (aliasname) (aliascontents)]](https://github.com/Phasedragon/VTools/wiki/Aliases)
 
 * focus ([target](https://github.com/Phasedragon/VTools/wiki/Targets))
