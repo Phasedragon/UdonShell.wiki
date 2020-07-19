@@ -4,44 +4,50 @@ Capitalization does not matter.
 
 Text surrounded by <angle brackets> indicates the type of argument required by the function. Some functions offer alternative sets of arguments, also known as overloads. For example if you execute the tp function with two arguments, it will interpret the first argument as a target and the second argument as a vector. But if you execute it with one argument, it will interpret that as a vector and the target will be the person executing the command.
 
-* tp <target> <vector>
+* tp (target) (vector)
 
-* tp <vector>
+* tp (vector)
 
-* velocity <target> <vector>
+* velocity (target) (vector)
 
-* velocity <vector>
+* velocity (vector)
 
 * listplayers
 
 * printplayers
 
-* undo <target>
+* undo (target)
 
-* runspeed <target> <value>
+* undo
 
-* jumpimpulse <target> <value>
+* runspeed (target) (number)
 
-* gravity <target> <value>
+* jumpimpulse (target) (number)
 
-* roll <dice>
+* gravity (target) (number)
 
-* send <target> <command>
+* roll (dice)
 
-* set <target> <variable> <value>
+* send (target) (command)
 
-* logcolor <color>
+* send (command)
 
-* paralyze <target>
+* set (target) (variable) (value)
 
-* unparalyze <target>
+* set (variable) (value)
 
-* ban <target>
+* logcolor (vector4)
 
-* unban <target>
+* paralyze (target)
 
-* avatar <target> <avatarID>
+* unparalyze (target)
 
-* setalias <type> <aliasname> <aliascontents>
+* ban (target)
 
-* focus <target>
+* unban (target)
+
+* avatar (target) (avatarID)
+
+* setalias (aliastype) (aliasname) (aliascontents)
+
+* focus (target)
