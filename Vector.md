@@ -4,13 +4,13 @@ A vector can be defined in many different ways. The syntax is similar to definin
 
 * Any location, such as red, green, or blue. use help locations to get a full list
 
-* @S self
+* `@S` self
 
-* @E the person who executed the command
+* `@E` the person who executed the command
 
-* @M master
+* `@M` master
 
-* Raw coordinates (number,number,number)
+* Raw coordinates `(number,number,number)`
 
 
 ***
@@ -45,9 +45,9 @@ will teleport yourself to the half way point between red and blue.
 ***
 Space modifiers can be used to define the space that raw coordinates work within.
 
-* ~ will be relative to the position
-* /# will be relative to the rotation
-* ^ will be relative to both position and rotation
+* `~` will be relative to the position
+* `#` will be relative to the rotation
+* `^` will be relative to both position and rotation
 
 `@e^0,0,10`
 
