@@ -6,13 +6,13 @@ Text surrounded by parentheses indicate the type of argument required by the fun
 
 * tp ([target](https://github.com/Phasedragon/VTools/wiki/Targets)) ([vector](https://github.com/Phasedragon/VTools/wiki/Vectors))
 
-* tp [(vector)](https://github.com/Phasedragon/VTools/wiki/Vectors)
+* tp ([vector](https://github.com/Phasedragon/VTools/wiki/Vectors))
 
-* velocity [(target)](https://github.com/Phasedragon/VTools/wiki/Targets) [(vector)](https://github.com/Phasedragon/VTools/wiki/Vectors)
+* velocity ([target](https://github.com/Phasedragon/VTools/wiki/Targets)) ([vector](https://github.com/Phasedragon/VTools/wiki/Vectors))
 
-* velocity [(vector)](https://github.com/Phasedragon/VTools/wiki/Vectors)
+* velocity ([vector](https://github.com/Phasedragon/VTools/wiki/Vectors))
 
-* respawn [(target)](https://github.com/Phasedragon/VTools/wiki/Targets)
+* respawn ([target](https://github.com/Phasedragon/VTools/wiki/Targets))
 
 * respawn
 
@@ -20,19 +20,19 @@ Text surrounded by parentheses indicate the type of argument required by the fun
 
 * printplayers
 
-* undo [(target)](https://github.com/Phasedragon/VTools/wiki/Targets)
+* undo ([target](https://github.com/Phasedragon/VTools/wiki/Targets))
 
 * undo
 
-* runspeed [(target)](https://github.com/Phasedragon/VTools/wiki/Targets) (number)
+* runspeed ([target](https://github.com/Phasedragon/VTools/wiki/Targets)) (number)
 
-* jumpimpulse [(target)](https://github.com/Phasedragon/VTools/wiki/Targets) (number)
+* jumpimpulse ([target](https://github.com/Phasedragon/VTools/wiki/Targets)) (number)
 
-* gravity [(target)](https://github.com/Phasedragon/VTools/wiki/Targets) (number)
+* gravity ([target](https://github.com/Phasedragon/VTools/wiki/Targets)) (number)
 
 * roll (dice)
 
-* send [(target)](https://github.com/Phasedragon/VTools/wiki/Targets) (command)
+* send ([target](https://github.com/Phasedragon/VTools/wiki/Targets)) (command)
 
 * [send (command)](https://github.com/Phasedragon/VTools/wiki/Set-and-Send)
 
@@ -42,16 +42,16 @@ Text surrounded by parentheses indicate the type of argument required by the fun
 
 * logcolor (color)
 
-* paralyze [(target)](https://github.com/Phasedragon/VTools/wiki/Targets)
+* paralyze ([target](https://github.com/Phasedragon/VTools/wiki/Targets))
 
-* unparalyze [(target)](https://github.com/Phasedragon/VTools/wiki/Targets)
+* unparalyze ([target](https://github.com/Phasedragon/VTools/wiki/Targets))
 
-* ban [(target)](https://github.com/Phasedragon/VTools/wiki/Targets)
+* ban ([target](https://github.com/Phasedragon/VTools/wiki/Targets))
 
-* unban [(target)](https://github.com/Phasedragon/VTools/wiki/Targets)
+* unban ([target](https://github.com/Phasedragon/VTools/wiki/Targets))
 
-* avatar [(target)](https://github.com/Phasedragon/VTools/wiki/Targets) (avatarID)
+* avatar ([target](https://github.com/Phasedragon/VTools/wiki/Targets)) (avatarID)
 
 * setalias (aliastype) (aliasname) (aliascontents)
 
-* focus [(target)](https://github.com/Phasedragon/VTools/wiki/Targets)
+* focus ([target](https://github.com/Phasedragon/VTools/wiki/Targets))
