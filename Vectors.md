@@ -18,7 +18,7 @@ For convenience, raw coordinates can be defined as simply as `0,10,0` however th
 
 ***
 
-note that in the case of defining a vector, @s is referring to each person who is receiving the command individually. That means if you use the command
+note that in the case of defining a vector, @s is referring to each person who is receiving the command individually. That means the command
 
 `teleport @a @s`
 
