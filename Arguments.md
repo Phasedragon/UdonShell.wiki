@@ -12,11 +12,11 @@ Used to define a position or direction. Made up of multiple numbers.
 
 Used to define floats, ints, and combined together to make a vector.
 
-* [Variable](https://github.com/Phasedragon/VTools/wiki/SetAndSend)
+* [Variable](https://github.com/Phasedragon/VTools/wiki/Set-and-Send)
 
 Used to define the name of the variable you want to set in the set command.
 
-* [Command](https://github.com/Phasedragon/VTools/wiki/SetAndSend)
+* [Command](https://github.com/Phasedragon/VTools/wiki/Set-and-Send)
 
 Used to define command you want to send in the send command.
 
