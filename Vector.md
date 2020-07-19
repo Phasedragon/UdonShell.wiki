@@ -14,3 +14,12 @@ A vector can be defined in many different ways. The syntax is similar to definin
 
 ***
 
+note that in the case of defining a vector, @s is referring to each person who is receiving the command individually. That means if you use the command
+
+`teleport @a @s`
+
+will not change anything, because every player will simply be teleported back to themselves. If you want to refer to the person executing the command, use @e. For example executing the command
+
+`teleport @a @e`
+
+will correctly teleport everyone to you.
