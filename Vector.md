@@ -46,7 +46,7 @@ will teleport yourself to the half way point between red and blue.
 Space modifiers can be used to define the space that raw coordinates work within.
 
 * ~ will be relative to the position
-* # will be relative to the rotation
+* /# will be relative to the rotation
 * ^ will be relative to both position and rotation
 
 `@e^0,0,10`
