@@ -1,17 +1,24 @@
 ## Complex arguments that require their own page
 
-* [Targets](https://github.com/Phasedragon/VTools/wiki/Targets)
+* [Target](https://github.com/Phasedragon/VTools/wiki/Targets)
 
 Used to define a player or groups of players
 
-* [Vectors](https://github.com/Phasedragon/VTools/wiki/Vectors)
+* [Vector](https://github.com/Phasedragon/VTools/wiki/Vectors)
 
 Used to define a position or direction. Made up of multiple numbers.
 
-* [Numbers](https://github.com/Phasedragon/VTools/wiki/Numbers)
+* [Number](https://github.com/Phasedragon/VTools/wiki/Numbers)
 
 Used to define floats, ints, and combined together to make a vector.
 
+*[Variable](https://github.com/Phasedragon/VTools/wiki/SetAndSend)
+
+Used to define the name of the variable you want to set in the set command.
+
+*[Command](https://github.com/Phasedragon/VTools/wiki/SetAndSend)
+
+Used to define command you want to send in the send command.
 
 
 ## Uncommon or simple arguments that do not have their own pages
@@ -36,12 +43,6 @@ Used in the logcolor command to change the color of text. Last number is optiona
 
 Numbers are clamped between 0 (minimum) and 1 (maximum)
 
-The first number determines the red component
-
-The second number determines the green component
-
-The third number determines the blue component
-
-The fourth number determines the alpha component
+the four numbers define red, green, blue, and opacity respectively.
 
 Example: `logcolor 1,0,0,1` will turn the log red.
