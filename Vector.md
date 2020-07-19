@@ -10,7 +10,7 @@ A vector can be defined in many different ways. The syntax is similar to definin
 
 * @M master
 
-* Raw coordinates
+* Raw coordinates (number,number,number)
 
 ***
 
@@ -23,3 +23,13 @@ will not change anything, because every player will simply be teleported back to
 `teleport @a @e`
 
 will correctly teleport everyone to you.
+
+
+***
+
+Vectors can be added and subtracted together, or multiplied and divided with a number. For example
+
+`teleport @a red+0,5,0`
+
+will teleport everyone to 5 meters above the red location.
+
