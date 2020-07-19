@@ -11,6 +11,10 @@ Aliases can be defined in two ways, either through the editor or ingame. Note th
 
 ***
 
+Aliases set in editor can be a way of getting around the vrchat string syncing limit. Normally you can only have commands that are a few dozen characters long. But if you use an alias set through the editor, it can be nearly as long as you want.
+
+***
+
 `setalias (type) (aliasname) (aliascontents)`
 
 * type refers to the type of alias you want to set, as seen above
@@ -21,7 +25,6 @@ Aliases can be defined in two ways, either through the editor or ingame. Note th
 
 
 ***
-
 
 example: `setalias target stooges moe+larry+curly`
 
@@ -38,3 +41,7 @@ then if you execute `tp @a random` everyone will teleport to a random position w
 example: `setalias command repel velocity [distance:@e:5]-@e @s-@e*5+0,5,0`
 
 then if you execute `repel` it will push away all players within 5 meters of you
+
+***
+
+Aliases cannot contain other aliases. `setalias command jump velocity stooges 0,5,0` would not work because it contains the stooges alias.
