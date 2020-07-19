@@ -24,21 +24,21 @@ Text surrounded by parentheses indicate the type of argument required by the fun
 
 * undo
 
-* runspeed ([target](https://github.com/Phasedragon/VTools/wiki/Targets)) (number)
+* runspeed ([target](https://github.com/Phasedragon/VTools/wiki/Targets)) ([number](https://github.com/Phasedragon/VTools/wiki/Numbers))
 
-* jumpimpulse ([target](https://github.com/Phasedragon/VTools/wiki/Targets)) (number)
+* jumpimpulse ([target](https://github.com/Phasedragon/VTools/wiki/Targets)) ([number](https://github.com/Phasedragon/VTools/wiki/Numbers))
 
-* gravity ([target](https://github.com/Phasedragon/VTools/wiki/Targets)) (number)
+* gravity ([target](https://github.com/Phasedragon/VTools/wiki/Targets)) ([number](https://github.com/Phasedragon/VTools/wiki/Numbers))
 
 * roll (dice)
 
-* send ([target](https://github.com/Phasedragon/VTools/wiki/Targets)) (command)
+* [send (target) (command)](https://github.com/Phasedragon/VTools/wiki/Set-and-Send)
 
 * [send (command)](https://github.com/Phasedragon/VTools/wiki/Set-and-Send)
 
 * [set (target) (variable) (value)](https://github.com/Phasedragon/VTools/wiki/Set-and-Send)
 
-* set (variable) (value)
+* [set (variable) (value)](https://github.com/Phasedragon/VTools/wiki/Set-and-Send)
 
 * logcolor (color)
 
