@@ -1,1 +1,30 @@
-temp stub
+A target can be defined with
+
+* Any player name, not case sensitive, can be partial
+
+* `@A` all players in the instance
+
+* `@S` self
+
+* `@E` the person who executed the command
+
+* `@M` master
+
+* `@L` late joiners
+
+* `@F` [focused players](https://github.com/Phasedragon/VTools/wiki/Focus)
+
+* [Target Selectors](https://github.com/Phasedragon/VTools/wiki/Target-Selectors)
+
+
+***
+Multiple targets can be added or subtracted together in order to fine tune exactly who you want to target.
+
+`@a-@e` selects everyone in the instance except the player executing the command
+
+`@m+@e` selects the master and the player executing the command
+
+
+***
+In the case of defining a target, @s refers to the person executing the command. Unlike when defining a [vector](https://github.com/Phasedragon/VTools/wiki/Vectors) it is functionally identical to @e when defining a target.
+
