@@ -26,9 +26,13 @@ Example: `2d10`
 
 Used in the avatar command to define what avatar you want the player to switch to.
 
+Example: `avatar @a avtr_44c0a091-8a98-4467-af04-a2f6110391ae` will turn everyone into a brush
+
+note that the [alias](https://github.com/Phasedragon/VTools/wiki/Aliases) feature is very useful for avatarIDs so that you don't have to copy and paste the ID every time.
+
 * Color `(number),(number),(number),(number)`
 
-Used in the logcolor command to change the color of text.
+Used in the logcolor command to change the color of text. Last number is optional
 
 Numbers are clamped between 0 (minimum) and 1 (maximum)
 
@@ -38,4 +42,6 @@ The second number determines the green component
 
 The third number determines the blue component
 
-The third number determines the alpha component
+The fourth number determines the alpha component
+
+Example: `logcolor 1,0,0,1` will 
