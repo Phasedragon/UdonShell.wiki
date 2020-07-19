@@ -11,6 +11,9 @@ Text surrounded by <angle brackets> indicates the type of argument required by t
 * velocity (target) (vector)
 
 * velocity (vector)
+* respawn (target)
+
+* respawn
 
 * listplayers
 
