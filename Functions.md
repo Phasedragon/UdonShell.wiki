@@ -55,3 +55,8 @@ Text surrounded by parentheses indicate the type of argument required by the fun
 * [setalias (aliastype) (aliasname) (aliascontents)]](https://github.com/Phasedragon/VTools/wiki/Aliases)
 
 * focus ([target](https://github.com/Phasedragon/VTools/wiki/Targets))
+
+
+
+***
+Functions can be preceded by [command selectors](https://github.com/Phasedragon/VTools/wiki/Command-selectors) in order to choose who you want to send the command to.
