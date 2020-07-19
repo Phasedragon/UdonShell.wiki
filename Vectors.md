@@ -1,4 +1,4 @@
-A vector can be defined in many different ways. The syntax is similar to defining targets, but there are some exceptions. You cannot define a vector using targets that may represent multiple players. For that reason, both @a and @f are not usable in this situation.
+A vector is an [argument](https://github.com/Phasedragon/VTools/wiki/Arguments) that can be defined in many different ways. The syntax is similar to defining targets, but there are some exceptions. You cannot define a vector using targets that may represent multiple players. For that reason, both @a and @f are not usable in this situation.
 
 * Any player name, not case sensitive, can be partial
 
