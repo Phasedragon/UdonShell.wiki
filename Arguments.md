@@ -4,7 +4,7 @@
 
 Used to define a player or groups of players
 
-* (Vectors](https://github.com/Phasedragon/VTools/wiki/Vectors)
+* [Vectors](https://github.com/Phasedragon/VTools/wiki/Vectors)
 
 Used to define a position or direction. Made up of multiple numbers.
 
