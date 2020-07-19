@@ -1,4 +1,4 @@
-A target is an argument used to define who a command is targetting. it can be defined with
+A target is an [argument](https://github.com/Phasedragon/VTools/wiki/Arguments) used to define who a command is targetting. it can be defined with
 
 * Any player name, not case sensitive, can be partial
 
