@@ -9,3 +9,5 @@ Commands are made up of one or more functions. Each function accepts a different
 [Arguments](https://github.com/Phasedragon/VTools/wiki/Arguments)
 
 [Sequences](https://github.com/Phasedragon/VTools/wiki/Sequences)
+
+[Aliases](https://github.com/Phasedragon/VTools/wiki/Aliases)
