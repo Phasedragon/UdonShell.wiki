@@ -34,9 +34,9 @@ Text surrounded by parentheses indicate the type of argument required by the fun
 
 * send (target) (command)
 
-* send (command)
+* [send (command)](https://github.com/Phasedragon/VTools/wiki/Set-and-Send)
 
-* set (target) (variable) (value)
+* [set (target) (variable) (value)](https://github.com/Phasedragon/VTools/wiki/Set-and-Send)
 
 * set (variable) (value)
 
