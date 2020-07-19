@@ -36,9 +36,9 @@ Text surrounded by <angle brackets> indicates the type of argument required by t
 
 * send (command)
 
-* set (target) (type) (value)
+* set (target) (variable) (value)
 
-* set (type) (value)
+* set (variable) (value)
 
 * logcolor (color)
 
