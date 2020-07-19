@@ -1,1 +1,40 @@
-temp stub
+Aliases allow you to create quick shortcuts for the following features:
+
+* command
+* avatar
+* vector
+* target
+
+***
+
+Aliases can be defined in two ways, either through the editor or ingame. Note that if an alias is defined ingame, it will only work for people who were in the instance when the alias was declared.
+
+***
+
+`setalias (type) (aliasname) (aliascontents)`
+
+* type refers to the type of alias you want to set, as seen above
+
+* aliasname refers to the name of the alias that you want to call after it has been set.
+
+* aliascontents can be whatever you want the alias to link to
+
+
+***
+
+
+example: `setalias target stooges moe+larry+curly`
+
+then if you execute `tp stooges red` it will teleport moe, larry, and curly to the red location
+
+example: `setalias avatar brush avtr_44c0a091-8a98-4467-af04-a2f6110391ae`
+
+then if you execute `avatar @a brush` everyone will turn into the brush avatar
+
+example: `setalias vector random (r-10:10,0,r-10:10)`
+
+then if you execute `tp @a random` everyone will teleport to a random position within a 20x20 meter square
+
+example: `setalias command repel velocity [distance:@e:5]-@e @s-@e*5+0,5,0`
+
+then if you execute `repel` it will push away all players within 5 meters of you
