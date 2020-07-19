@@ -55,7 +55,7 @@ Will define a position 10 meters straight ahead of where the executor of the com
 
 `tp @a ~0,10,0`
 
-The left side is left blank, so it will default to the person receiving the command, just like @s. This command will teleport everyone 10 meters directly upwards relative to their current position.
+The left side is left blank, so it will default to the person receiving the command. It is functionally equivalent to `tp @a @s~0,10,0` This command will teleport everyone 10 meters directly upwards relative to their current position.
 
 `velocity #0,0,20`
 
