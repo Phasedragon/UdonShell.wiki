@@ -10,7 +10,7 @@ A vector can be defined in many different ways. The syntax is similar to definin
 
 * `@M` master
 
-* Raw coordinates `(number,number,number)`
+* `(number,number,number)` Raw coordinates
 
 
 ***
