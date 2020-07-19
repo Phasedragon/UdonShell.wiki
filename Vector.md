@@ -27,9 +27,12 @@ will correctly teleport everyone to you.
 
 ***
 
-Vectors can be added and subtracted together, or multiplied and divided with a number. For example
+Vectors can be added and subtracted together, or multiplied and divided with a number. All mathematical operations are conducted **left to right.**
 
 `teleport @a red+0,5,0`
 
 will teleport everyone to 5 meters above the red location.
 
+`teleport @s red+blue/2`
+
+will 
