@@ -46,3 +46,5 @@ Numbers are clamped between 0 (minimum) and 1 (maximum)
 the four numbers define red, green, blue, and opacity respectively. The last number is optional, and if left blank will default to 1.
 
 Example: `logcolor 1,0,0,1` will turn the log red.
+
+* Help argument
