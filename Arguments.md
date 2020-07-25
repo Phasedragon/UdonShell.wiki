@@ -39,12 +39,12 @@ note that the [alias](https://github.com/Phasedragon/VTools/wiki/Aliases) featur
 
 Used in the logcolor command to change the color of text
 
-`(number),(number),(number),(number)`
+`(number),(number),(number)`
 
-Numbers are clamped between 0 (minimum) and 1 (maximum)
+Numbers are clamped between 0 (minimum) and 255 (maximum)
 
-the four numbers define red, green, blue, and opacity respectively. The last number is optional, and if left blank will default to 1.
+the four numbers define red, green, and blue respectively. The last number is optional, and if left blank will default to 1.
 
-Example: `logcolor 1,0,0,1` will turn the log red.
+Example: `logcolor 255,0,0` will turn the log red.
 
 * Help argument
