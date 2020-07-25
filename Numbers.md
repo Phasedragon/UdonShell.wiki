@@ -14,4 +14,4 @@ example: `tp @a i,0,0` will teleport all players lined up by their order of join
 
 example: `tp 0,t5,0` teleports the player to a location between 0,0,0 and 0,5,0 depending on their time since level load.
 
-Modulo is an operation which divides A (dividend) by B (divisor) and returns the remainder. It can be used in functions where you want something to change over time but continually loop.
+Modulo is an operation which divides A (dividend) by B (divisor) and returns the remainder. It can be used in functions where you want something to change over time but continually loop. This is a temporary shortcut until the number argument accepts math. The most common way to use time would most likely involve the modulo function so it is hard coded in.
