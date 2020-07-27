@@ -43,7 +43,7 @@ Used in the logcolor command to change the color of text
 
 Numbers are clamped between 0 (minimum) and 255 (maximum)
 
-the three numbers define red, green, and blue respectively. The last number is optional, and if left blank will default to 1.
+the three numbers define red, green, and blue respectively.
 
 Example: `logcolor 255,0,0` will turn the log red.
 
