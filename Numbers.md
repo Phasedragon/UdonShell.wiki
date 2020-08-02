@@ -2,25 +2,25 @@ A number is an [argument](https://github.com/Phasedragon/VTools/wiki/Arguments) 
 
 A number can be constructed with math, using the following operators:
 
-'+' Addition
+`+` Addition
 
-'-' Subtraction
+`-` Subtraction
 
-'*' Multiplication
+`*` Multiplication
 
-'/' Division
+`/` Division
 
-'%' Modulo
+`%` Modulo
 
-'^' Power
+`^` Power
 
-For example: '5*5+5 = 30'
+For example: `5*5+5 = 30`
 
 ***
 
 All operators are calculated **left to right** but this can be controlled through the use of parentheses
 
-For example: '5*(5+5) = 125'
+For example: `5*(5+5) = 125`
 
 ***
 
