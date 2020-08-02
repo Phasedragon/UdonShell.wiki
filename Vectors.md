@@ -62,11 +62,11 @@ Space modifiers can be used to define the space that raw coordinates work within
 * `#` will be relative to the rotation
 * `~` will be relative to both position and rotation
 
-`velocity @a ~0,10,10`
+`velocity @a #0,10,10`
 
 The left side is left blank, so it will default to the person receiving the command. This command will launch everyone 10 meters per second upwards and 10 meters per second forwards in the direction they are looking.
 
-`tp @s#0,0,10`
+`tp @s~0,0,10`
 
 Will teleport the player 10 meters straight ahead
 
