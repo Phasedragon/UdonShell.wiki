@@ -78,4 +78,4 @@ Vector functions allow you to create a vector with more complex behaviour.
 
 `raycast:(point):(direction):(range)` will create a raycast with the listed properties and return the hit point of the raycast.
 
-`spherecast:(point):(direction):(radius):(range)` will create a raycast with the listed properties and return the hit point of the raycast.
+`spherecast:(point):(direction):(radius):(range)` will create a spherecast with the listed properties and return the hit point of the raycast.
