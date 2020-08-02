@@ -43,7 +43,7 @@ Between a vector and a number, the following operations are available:
 
 `*` Multiplication
 
-See the page about numbers to see what operations can be done between two numbers
+See [numbers](https://github.com/Phasedragon/VTools/wiki/Numbers) page to see what operations can be done between two numbers
 
 
 `teleport @a red+0,5,0`
