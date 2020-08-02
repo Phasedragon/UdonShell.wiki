@@ -12,10 +12,6 @@ A vector is an [argument](https://github.com/Phasedragon/VTools/wiki/Arguments) 
 
 * `(number,number,number)` Raw coordinates
 
-
-***
-For convenience, raw coordinates can be defined as simply as `0,10,0` however they must be surrounded by parentheses if you want to include a negative sign, like so `(0,0,-10)`
-
 ***
 
 note that in the case of defining a vector, @s is referring to each person who is receiving the command individually. That means the command
@@ -31,7 +27,24 @@ will correctly teleport everyone to you.
 
 ***
 
-Vectors can be added and subtracted together, or multiplied and divided with a number. All mathematical operations are conducted **left to right.**
+Vectors can be constructed in more detail using math. All mathematical operations are conducted **left to right** but can be further controlled using parentheses.
+
+Between two vectors, the following operations are available:
+
+`+` Addition
+
+`-` Subtraction
+
+`*` Multiplication
+
+Between a vector and a number, the following operations are available:
+
+`/` Division
+
+`*` Multiplication
+
+See the page about numbers to see what operations can be done between two numbers
+
 
 `teleport @a red+0,5,0`
 
@@ -41,22 +54,28 @@ will teleport everyone to 5 meters above the red location.
 
 will teleport yourself to the half way point between red and blue.
 
+`velocity 
 
 ***
 Space modifiers can be used to define the space that raw coordinates work within.
 
-* `~` will be relative to the position
-* `#` will be relative to the rotation
-* `^` will be relative to both position and rotation
+* `~` will be relative to the rotation
+* `#` will be relative to both position and rotation
 
-`@e^0,0,10`
+`velocity @a ~0,10,10`
 
-Will define a position 10 meters straight ahead of where the executor of the command is looking.
+The left side is left blank, so it will default to the person receiving the command. This command will launch everyone 10 meters per second upwards and 10 meters per second forwards in the direction they are looking.
 
-`tp @a ~0,10,0`
+`tp @s#0,0,10`
 
-The left side is left blank, so it will default to the person receiving the command. It is functionally equivalent to `tp @a @s~0,10,0` This command will teleport everyone 10 meters directly upwards relative to their current position.
+Will teleport the player 10 meters straight ahead
 
-`velocity #0,0,20`
+***
 
-The # space modifier rotates the coordinates by the defined target's rotation. This command would launch the player 20 meters per second in the direction that player is facing.
+Vector functions allow you to create a vector with more complex behaviour.
+
+`normalize:(vector)` will return a vector with it's length clamped to 1. `normalize:0,5,0` will turn into `0,1,0`.
+
+`raycast:(point):(direction):(range)` will create a raycast with the listed properties and return the hit point of the raycast.
+
+`spherecast:(point):(direction):(radius):(range)` will create a raycast with the listed properties and return the hit point of the raycast.
