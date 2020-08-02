@@ -1,6 +1,30 @@
 A number is an [argument](https://github.com/Phasedragon/VTools/wiki/Arguments) that can be defined as simply as 2.4 or 50, but they also include some extra features in order to construct more complicated commands.
 
-All of the below can be shortened, for example 'rand' will behave the same as 'random' and 't' will behave the same as 'timesincelevelload'
+A number can be constructed with math, using the following operators:
+
+'+' Addition
+
+'-' Subtraction
+
+'*' Multiplication
+
+'/' Division
+
+'%' Modulo
+
+'^' Power
+
+For example: '5*5+5 = 30'
+
+***
+
+All operators are calculated **left to right** but this can be controlled through the use of parentheses
+
+For example: '5*(5+5) = 125'
+
+***
+
+The following variables can be used within a number argument to add extra versatility.
 
 * `random:(number):(number)` returns a random number using the two numbers as a minimum and maximum.
 
