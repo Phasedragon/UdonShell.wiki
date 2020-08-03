@@ -1,0 +1,20 @@
+
+***
+0.6
+
+* added autocomplete to make suggestion. this works for functions and base-level arguments but does not yet help when defining more complex functions
+
+* added a vr interface, which can be used by reaching up to your left shoulder
+
+* improved visuals across the board, including a fancy blur shader thanks to Xiexe
+
+* added command triggers, which are sort of like an alternative to vrc triggers. You can make them send commands when someone interacts, onentertrigger, onpickupusedown, etc.
+
+* improved math parsing, so you can choose which order the given math is evaluated. For example ```5*5+5 = 30``` but ```5*(5+5) = 125```
+
+* added a few variables that can be accessed in math parsing such as numplayers, indexofplayer, timesincelevelload, random, normalize, raycast, and spherecast.
+for example: ```numplayers/indexofplayer``` will give you a value between 0 and 1 of where the player is within the list of players. This is used in the meetingonme command, which will line up every player in the instance in an evenly spaced circle
+
+* added broadcast and whisper commands, to talk to everyone in the instance at once or just a specific group of people.
+
+* added prop library functionality, so you can spawn basic pickups. You can add new props in the proplibrary/templates gameobject. Anything you put in there will be a template, and you can spawn as many of them as you want. The proplibrary can have a maximum of 128 objects out at once, and each object can transform into a template.
