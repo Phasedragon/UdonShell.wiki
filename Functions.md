@@ -6,7 +6,7 @@ Text surrounded by parentheses indicate the type of argument required by the fun
 
 Commands can be preceded by [command selectors](https://github.com/Phasedragon/VTools/wiki/Command-selectors) in order to choose who you want to send the command to.
 
-* tp ([target](https://github.com/Phasedragon/VTools/wiki/Targets)) ([vector](https://github.com/Phasedragon/VTools/wiki/Vectors))
+* tp ([target](https://github.com/Phasedragon/VTools/wiki/Targets)) ([position](https://github.com/Phasedragon/VTools/wiki/Vectors)) (rotation)
 
 * tp ([vector](https://github.com/Phasedragon/VTools/wiki/Vectors))
 
