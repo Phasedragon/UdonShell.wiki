@@ -8,23 +8,15 @@ Commands can be preceded by [command selectors](https://github.com/Phasedragon/V
 
 * tp ([target](https://github.com/Phasedragon/VTools/wiki/Targets)) ([position](https://github.com/Phasedragon/VTools/wiki/Vectors)) (rotation)
 
-* tp ([vector](https://github.com/Phasedragon/VTools/wiki/Vectors))
-
 * velocity ([target](https://github.com/Phasedragon/VTools/wiki/Targets)) ([vector](https://github.com/Phasedragon/VTools/wiki/Vectors))
 
-* velocity ([vector](https://github.com/Phasedragon/VTools/wiki/Vectors))
-
 * respawn ([target](https://github.com/Phasedragon/VTools/wiki/Targets))
-
-* respawn
 
 * listplayers
 
 * printplayers
 
 * undo ([target](https://github.com/Phasedragon/VTools/wiki/Targets))
-
-* undo
 
 * runspeed ([target](https://github.com/Phasedragon/VTools/wiki/Targets)) ([number](https://github.com/Phasedragon/VTools/wiki/Numbers))
 
