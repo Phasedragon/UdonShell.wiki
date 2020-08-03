@@ -7,3 +7,5 @@
 [Sequences](https://github.com/Phasedragon/VTools/wiki/Sequences)
 
 [Aliases](https://github.com/Phasedragon/VTools/wiki/Aliases)
+
+[Versions](https://github.com/Phasedragon/VTools/wiki/Versions)
