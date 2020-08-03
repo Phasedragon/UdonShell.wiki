@@ -1,6 +1,6 @@
 
 ***
-0.6
+V0.6 August 3rd
 
 * added autocomplete to make suggestion. this works for functions and base-level arguments but does not yet help when defining more complex functions
 
