@@ -54,6 +54,10 @@ Commands can be preceded by [command selectors](https://github.com/Phasedragon/V
 
 * avatar ([target](https://github.com/Phasedragon/VTools/wiki/Targets)) ([avatarID](](https://github.com/Phasedragon/VTools/wiki/Arguments)))
 
-* [setalias (aliastype) (aliasname) (aliascontents)](https://github.com/Phasedragon/VTools/wiki/Aliases)
+* [setalias](https://github.com/Phasedragon/VTools/wiki/Aliases) (aliastype) (aliasname) (aliascontents)
 
 * focus ([target](https://github.com/Phasedragon/VTools/wiki/Targets))
+
+* broadcast
+
+* whisper ([target](https://github.com/Phasedragon/VTools/wiki/Targets))
