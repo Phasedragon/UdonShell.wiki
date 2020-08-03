@@ -1,5 +1,9 @@
 This page lists all the different things you may want to do immediately after importing the package.
 
+* Add the prefab to your world
+
+The prefab is located in Assets/Phasedragon/Adminutilities/Prefabs
+
 * Change op list
 
 Navigate to the settings section of adminutilities/core. There you can find the op list, where you can choose who gets access to the admin controls automatically. The physgun can only be given to one player at a time, so if a name is higher on the op list, they will have a higher priority for getting it.
