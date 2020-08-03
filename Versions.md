@@ -2,6 +2,8 @@
 ***
 V0.6 August 3rd
 
+* special character ^ has been changed, it no longer represents a space modifier like `@e^0,0,1`, instead it is used for power like `5^2 = 25`
+
 * added autocomplete to make suggestion. this works for functions and base-level arguments but does not yet help when defining more complex functions
 
 * added a vr interface, which can be used by reaching up to your left shoulder
