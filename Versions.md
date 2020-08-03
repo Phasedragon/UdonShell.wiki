@@ -12,10 +12,12 @@ V0.6 August 3rd
 
 * added command triggers, which are sort of like an alternative to vrc triggers. You can make them send commands when someone interacts, onentertrigger, onpickupusedown, etc.
 
-* improved math parsing, so you can choose which order the given math is evaluated. For example ```5*5+5 = 30``` but ```5*(5+5) = 125```
+* improved math parsing, so you can choose which order the given math is evaluated. 
+
+For example ```5*5+5 = 30``` but ```5*(5+5) = 125```
 
 * added a few variables that can be accessed in math parsing such as numplayers, indexofplayer, timesincelevelload, random, normalize, raycast, and spherecast.
-for example: ```numplayers/indexofplayer``` will give you a value between 0 and 1 of where the player is within the list of players. This is used in the meetingonme command, which will line up every player in the instance in an evenly spaced circle
+for example: ```numplayers/indexofplayer``` will give you a value between 0 and 1 of where the player is within the list of players. This is used in the meetingonme command, which will line up every player in the instance in an evenly spaced circle. (Documentation needed)
 
 * added broadcast and whisper commands, to talk to everyone in the instance at once or just a specific group of people.
 
