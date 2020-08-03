@@ -2,7 +2,7 @@
 ***
 V0.6 August 3rd
 
-* special character ^ has been changed, it no longer represents a space modifier like `@e^0,0,1`, instead it is used for power like `5^2 = 25`. The ~ character has taken it's place, so `tp ~0,0,5` would teleport you 5 meters forward. ~ was previously used to add two vectors together, and was redundant since you can just do add them together directly with `@e+0,5,0`
+* special character ^ has been changed, it no longer represents a space modifier like `@e^0,0,1`, instead it is used for power like `5^2 = 25`. The ~ character has taken it's place, so `tp ~0,0,5` would teleport you 5 meters forward. ~ was previously used to add two vectors together, and was redundant since you can just add them together directly with `@e+0,5,0`
 
 * added autocomplete to make suggestion. this works for functions and base-level arguments but does not yet help when defining more complex functions
 
