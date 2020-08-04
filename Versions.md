@@ -1,3 +1,9 @@
+### Unreleased in development
+
+* Added audio to VR panel buttons
+
+* Fixed some bugs that made it break in open beta
+
 ### V0.6 August 3rd
 
 * special character ^ has been changed, it no longer represents a space modifier like `@e^0,0,1`, instead it is used for power like `5^2 = 25`. The ~ character has taken it's place, so `tp @e~0,0,5` would teleport you 5 meters forward. ~ was previously used to add two vectors together, and was redundant since you can just add them together directly with `@e+0,5,0`
