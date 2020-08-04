@@ -4,6 +4,8 @@
 
 * Fixed some bugs that made it break in open beta
 
+* Fixed bugs that broke proplibrary
+
 * VR Panel now resizes to your avatar
 
 ### V0.6 August 3rd
