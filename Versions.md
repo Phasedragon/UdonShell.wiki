@@ -2,7 +2,7 @@
 
 * Added audio to VR panel buttons
 
-* Fixed some bugs that made it break in open beta
+* Fixed some incompatibilities that made the vr panel break in open beta
 
 * Fixed bugs that broke proplibrary
 
