@@ -14,7 +14,7 @@ In the references section of core, you can find the teleportlocations inspector.
 
 * Add a world root to the noclip script
 
-If you want to be able to fly through the world with noclip, you have to provide a gameobject which will be marked as walkthrough by the noclip script. All children of that gameobject will be changed to the walkthrough layer, and back to the default layer. Note that if you have thousands of objects, this can be quite expensive to do because it has to iterate through every single child. I would recommend providing a root object with only a few hundred children. For example if you have large environment meshes and thousands of prop objects, you could target the environment meshes and leave the prop objects untouched.
+If you want to be able to fly through the world with noclip, you have to provide a gameobject which will be marked as walkthrough by the noclip script. All children of that gameobject will be changed to the walkthrough layer, and back to the default layer. Be careful not to affect any objects where the layer matters. Note that if you have thousands of objects, this can be quite expensive to do because it has to iterate through every single child. I would recommend providing a root object with only a few hundred children. For example if you have large environment meshes and thousands of prop objects, you could target the environment meshes and leave the prop objects untouched.
 
 * Add templates to the proplibrary
 
