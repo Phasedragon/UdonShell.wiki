@@ -4,6 +4,8 @@
 
 * Fixed some incompatibilities that made the vr panel break in open beta
 
+* Fixed broadcast command
+
 * Fixed bugs that broke proplibrary
 
 * VR Panel now resizes to your avatar
