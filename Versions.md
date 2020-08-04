@@ -1,4 +1,4 @@
-### Unreleased in development
+### V0.6.1 August 4th
 
 * Added audio to VR panel buttons
 
