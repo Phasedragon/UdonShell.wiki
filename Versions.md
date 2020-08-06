@@ -1,3 +1,14 @@
+### Unreleased in development
+
+* Added position/rotation arguments to whisper and broadcast
+
+* Added null check in case teleportlocations were null
+
+* Added FX Command which allows you to create particle/audio effects and activate them at any location
+
+* Improved handling of player names that contain special characters like spaces, +, -, &
+
+
 ### V0.6.1 August 4th
 
 * Added audio to VR panel buttons
