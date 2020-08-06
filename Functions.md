@@ -53,3 +53,5 @@ Commands can be preceded by [command selectors](https://github.com/Phasedragon/V
 * broadcast
 
 * whisper ([target](https://github.com/Phasedragon/VTools/wiki/Targets))
+
+* [FX](https://github.com/Phasedragon/VTools/wiki/FX-Function) (EffectID) (Position) (Rotation)
