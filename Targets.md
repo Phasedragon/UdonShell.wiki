@@ -20,11 +20,18 @@ A target is an [argument](https://github.com/Phasedragon/VTools/wiki/Arguments) 
 
 
 ***
+
 Multiple targets can be added or subtracted together in order to fine tune exactly who you want to target.
 
 `@a-@e` selects everyone in the instance except the player executing the command
 
 `@m+@e` selects the master and the player executing the command
+
+***
+
+If you want to target people only if they belong to multiple specific groups, you can use `&`
+
+`@o&[distance:@e:5]` selects ops that are also within 5 meters
 
 
 ***
