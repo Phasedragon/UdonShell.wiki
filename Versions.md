@@ -4,7 +4,7 @@
 
 * Added null check in case teleportlocations were null
 
-* Added [FX Function](https://github.com/Phasedragon/VTools/wiki/FX-Function) which allows you to create particle/audio effects and activate them at any location
+* Added [FX Function](https://github.com/Phasedragon/VTools/wiki/FX-Function) which allows you to create particle/audio effects and activate them at any location and pointing in any direction
 
 * Improved handling of player names that contain special characters like spaces, +, -, &
 
