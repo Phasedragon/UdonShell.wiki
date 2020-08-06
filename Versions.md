@@ -1,4 +1,4 @@
-### Unreleased in development
+### V0.6.2 August 6th
 
 * Added position/rotation arguments to whisper and broadcast
 
@@ -8,6 +8,7 @@
 
 * Improved handling of player names that contain special characters like spaces, +, -, &
 
+* VR Panel now reparents to the player's root when detached
 
 ### V0.6.1 August 4th
 
