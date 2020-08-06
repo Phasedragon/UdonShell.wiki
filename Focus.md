@@ -9,6 +9,3 @@ example: `focus [distance:@e:10]` will focus all players within 10 meters radius
 
 ***
 This function is entirely client side, which means if you focus based on distance or some other target that depends on position, it will be determined on your own client and you don't need to worry if someone had already left the area by the time they receive your command. It is effectively favor the shooter.
-
-***
-Known bug: Because it works by keeping track of the index of each focused player, it can become inaccurate if someone leaves the instance.
