@@ -4,6 +4,10 @@
 
 * Fixed prop despawning - needs further verification
 
+* Added more special math options - velocity, head, clamp, clampmagnitude
+
+* Improved space modifiers (~ and #) to be more generic
+
 ### V0.6.2 August 6th
 
 * Added position/rotation arguments to whisper and broadcast
