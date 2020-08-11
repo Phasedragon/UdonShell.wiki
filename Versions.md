@@ -1,3 +1,9 @@
+### Unreleased in development
+
+* Fixed name recognition and targetting - needs further verification
+
+* Fixed prop despawning - needs further verification
+
 ### V0.6.2 August 6th
 
 * Added position/rotation arguments to whisper and broadcast
