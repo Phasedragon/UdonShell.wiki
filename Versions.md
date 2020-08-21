@@ -1,6 +1,6 @@
 ### Unreleased in development
 
-* Fixed name recognition and targetting. Names are now sanitized to alphanumeric (0-9 and a-z). All characters outside this range are connverted to ?
+* Fixed name recognition and targetting. Names are now sanitized to alphanumeric (0-9 and a-z). All characters outside this range are converted to ?
 
 * Fixed prop despawning - needs further verification
 
