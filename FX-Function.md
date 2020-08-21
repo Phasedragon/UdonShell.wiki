@@ -1,6 +1,5 @@
-The FX function allows you to launch particles and audio clips at a specific location/rotation. To add a new effect, simply drop a particle system or audio source into the FXParent object.
+The FX function allows you to launch particles and audio clips at a specific location/rotation. To add a new effect, simply drop a particle system and/or audio source into the FXParent object.
 
-***
 
 * All particles and audio sources should be set to play on wake false and looping false
 
