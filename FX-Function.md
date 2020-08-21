@@ -2,16 +2,10 @@ The FX function allows you to launch particles and audio clips at a specific loc
 
 ***
 
-All particles and audio sources should be set to play on wake false and looping false
+* All particles and audio sources should be set to play on wake false and looping false
 
-***
+* Particle systems simulation space should be set to world because the object gets moved around to the most recent location
 
-Particle systems simulation space should be set to world because the object gets moved around to the most recent location
+* Only audiosources on the root object (direct child of FXParent) will be activated. Only one particle system at the root will be activated as well, but due to the nature of particles any children will inherit the state.
 
-***
-
-Only audiosources on the root object (direct child of FXParent) will be activated. Only one particle system at the root will be activated as well, but due to the nature of particles any children will inherit the state.
-
-***
-
-The name of the object should be unique so that you can properly choose what effect you want.
+* The name of the object should be unique so that you can properly choose what effect you want.
