@@ -1,12 +1,14 @@
 ### Unreleased in development
 
-* Fixed name recognition and targetting - needs further verification
+* Fixed name recognition and targetting. Names are now sanitized to alphanumeric (0-9 and a-z). All characters outside this range are connverted to ?
 
 * Fixed prop despawning - needs further verification
 
 * Added more special math options - velocity, head, clamp, clampmagnitude
 
 * Improved space modifiers (~ and #) to be more generic
+
+* Changed ban to jail to be more descriptive
 
 ### V0.6.2 August 6th
 
