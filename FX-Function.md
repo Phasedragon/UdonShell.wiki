@@ -10,7 +10,7 @@ Particle systems simulation space should be set to world because the object gets
 
 ***
 
-Only audiosources on the root object (direct child of FXParent) will be activated. Only one particle system at the root will be activated as well, but due to the nature of particles any children will inherit the state. Thus if you want both audio and particles, you must put both on the same object.
+Only audiosources on the root object (direct child of FXParent) will be activated. Only one particle system at the root will be activated as well, but due to the nature of particles any children will inherit the state.
 
 ***
 
