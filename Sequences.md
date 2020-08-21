@@ -10,4 +10,4 @@ To add a delay in the middle of a sequence, you can use the wait function.
 
 Example: launch yourself into the air and half a second later, launch yourself forward
 
-`velocity 0,10,0; wait 0.5; velocity #0,0,20`
+`velocity 0,10,0; wait 0.5; velocity @s#0,0,20`
