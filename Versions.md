@@ -11,7 +11,9 @@
 
 ### V0.7 August 25th
 
-* Fixed name recognition and targetting. Names are now sanitized to alphanumeric (0-9 and a-z). All characters outside this range are converted to ?
+* Implemented UdonToolkit to have a fancy inspector and to allow for prefab differences
+
+* Fixed name recognition and targetting. Names are now sanitized to alphanumeric (0-9 and a-z). All characters outside this range are converted to '?'
 
 * Fixed prop despawning
 
