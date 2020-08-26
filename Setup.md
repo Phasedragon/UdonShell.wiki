@@ -1,6 +1,6 @@
 This page lists all the different things you may want to do after importing the package.
 
-# Essential
+## Essential Setup
 
 * Add the prefab to your world
 
@@ -8,7 +8,7 @@ The prefab is located in Assets/Phasedragon/Adminutilities/Prefabs
 
 * Select any udonbehaviour and click "compile all udonsharp behaviours"
 
-# Optional
+## Optional Setup
 
 * Change op list
 
