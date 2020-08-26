@@ -8,7 +8,13 @@
 
 * Improved space modifiers (~ and #) to be more generic
 
-* Changed ban to jail to be more descriptive
+* Changed ban to jail to be more self explanatory
+
+* Changed default physgun key to shift G to avoid conflict with av3.0 menu
+
+* Added oppedcommands, which will activate whenever someone receives op
+
+* Added highestopcommands, which will activate locally for whoever is at the highest position on the op list in the instance
 
 ### V0.6.2 August 6th
 
