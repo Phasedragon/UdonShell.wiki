@@ -13,7 +13,7 @@
 
 * Fixed name recognition and targetting. Names are now sanitized to alphanumeric (0-9 and a-z). All characters outside this range are converted to ?
 
-* Fixed prop despawning - needs further verification
+* Fixed prop despawning
 
 * Added more special math options - velocity, head, clamp, clampmagnitude
 
