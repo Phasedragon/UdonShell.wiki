@@ -22,6 +22,10 @@ The prefab is located in Assets/Phasedragon/Adminutilities/Prefabs
 
 Navigate to the settings section of adminutilities/core. There you can find the op list, where you can choose who gets access to the admin controls automatically.
 
+* Change OppedCommands and HighestOpCommands
+
+Anything you put in OppedCommands will automatically execute when someone becomes an op, either through the oplist or through someone giving it to them. Anything put in HighestOpCommands will automatically execute for the person who is at the highest slot in the op list. If the highest op leaves, the list will be re-checked to find who is the next highest. This is necessary for physgun because only one player can have it at a time.
+
 * Set up teleport locations
 
 In the references section of core, you can find the teleportlocations inspector. If you provide transforms with unique names, you will be able to teleport to them
