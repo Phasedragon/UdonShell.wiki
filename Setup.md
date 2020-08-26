@@ -6,13 +6,21 @@ This page lists all the different things you may want to do after importing the 
 
 The prefab is located in Assets/Phasedragon/Adminutilities/Prefabs
 
-* Select any udonbehaviour and click "compile all udonsharp behaviours"
+* Select the core udonbehaviour, scroll all the way to the bottom, and click "compile all udonsharp behaviours."
+
+* Click on or modify any setting in the core's UTController script to guarantee that it will write all the values to the udonbehaviour.
+
+## Essential if you choose to modify any settings on the core
+
+* DO NOT modify any settings on the udonbehaviour directly. Always use the UTController.
+
+* After changing settings, select the root "AdminUtilities" object and apply changes to the prefab.
 
 ## Optional Setup
 
 * Change op list
 
-Navigate to the settings section of adminutilities/core. There you can find the op list, where you can choose who gets access to the admin controls automatically. The physgun can only be given to one player at a time, so if a name is higher on the op list, they will have a higher priority for getting it.
+Navigate to the settings section of adminutilities/core. There you can find the op list, where you can choose who gets access to the admin controls automatically.
 
 * Set up teleport locations
 
@@ -25,4 +33,3 @@ If you want to be able to fly through the world with noclip, you have to provide
 * Add templates to the proplibrary
 
 If you want to be able to spawn your own props, you can add templates to the proplibrary. This needs more documentation but in the meantime if you want to use it now just ask me.
-
