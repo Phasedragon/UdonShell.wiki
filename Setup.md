@@ -8,7 +8,7 @@ The prefab is located in Assets/Phasedragon/Adminutilities/Prefabs
 
 * Select the core udonbehaviour, scroll all the way to the bottom, and click "compile all udonsharp behaviours."
 
-* Click on or modify any setting in the core's UTController script to guarantee that it will write all the values to the udonbehaviour.
+* Click on a toggle or modify any setting in the core's UTController script to guarantee that it will write all the values to the udonbehaviour.
 
 ## Essential if you choose to modify any settings on the core
 
