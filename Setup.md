@@ -14,7 +14,7 @@ The prefab is located in Assets/Phasedragon/Adminutilities/Prefabs
 
 * DO NOT modify any settings on the udonbehaviour directly. Always use the UTController.
 
-* After changing settings, select the root "AdminUtilities" object and apply changes to the prefab.
+* After changing settings, select the root "AdminUtilities" object and apply changes to the prefab. Do not unpack the prefab if you ever want to move on to a new version easily. Yes, the UTController warns about using prefabs. Unpacking is an easy way out, but prevents all upgradeability. As long as you apply changes, you are doing it correctly and you don't need to unpack.
 
 ## Optional Setup
 
