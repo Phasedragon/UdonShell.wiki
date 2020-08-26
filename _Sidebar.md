@@ -1,5 +1,7 @@
 [Home](https://github.com/Phasedragon/VTools/wiki/Home)
 
+[Setup](https://github.com/Phasedragon/VTools/wiki/Setup)
+
 [Functions](https://github.com/Phasedragon/VTools/wiki/Functions)
 
 [Arguments](https://github.com/Phasedragon/VTools/wiki/Arguments)
