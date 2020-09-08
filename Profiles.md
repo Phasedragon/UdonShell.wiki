@@ -1,4 +1,16 @@
-Profiles allow you to hand out permissions to specific people however you want. Profiles are assigned in three ways: The default profile which is given to anyone that is unspecified, the oplist which allows you to choose specific people that w
+Profiles allow you to hand out permissions to specific people however you want. 
+
+Profiles are assigned in three ways: 
+
+* The default profile which is given to anyone that is unspecified
+
+* The oplist which allows you to define specific people and the profile to give them
+
+* Ingame with the setprofile command
+
+
+***
+
 
 These are the following properties currently available in profiles:
 
