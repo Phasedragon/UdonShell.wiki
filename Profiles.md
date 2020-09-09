@@ -8,6 +8,9 @@ Profiles are assigned in three ways:
 
 * Ingame with the setprofile command
 
+***
+There is currently a limitation with profiles and aliases where if someone sends a command with an alias that you don't have, you won't be able to unpack it. This will be resolved later, but until then every profile needs to have every alias
+
 
 ***
 
