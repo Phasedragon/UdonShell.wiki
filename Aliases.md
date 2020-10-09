@@ -46,7 +46,7 @@ then if you execute `repel` it will push away all players within 5 meters of you
 
 Aliases cannot contain other aliases. `setalias command jump velocity stooges 0,5,0` would not work because it contains the stooges alias.
 
-***
+# Replacement tags
 
 Command aliases can contain replacement tags. Replacement tags are a dollar sign followed by a number `$1 $2 $3`. They allow you to create aliases with arguments.
 
