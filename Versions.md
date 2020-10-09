@@ -1,3 +1,22 @@
+### Upcoming unreleased version
+
+* [Replacement tags for command aliases](https://github.com/Phasedragon/UdonShell/wiki/Aliases#replacement-tags) 
+
+* Added Profiles, which are text files that contain information about how a player should be treated.
+
+* Ping command
+
+* History lookup with ctrl-R in terminal and dedicated button in GUI
+
+* Noclip can be toggled by double tapping jump
+
+* Improved editor interface for external udon references
+
+* Added whisper and broadcast
+
+* Added category tabs to GUI
+
+
 ### V0.7.1 August 26th
 
 * Fixed various null reference crashes
