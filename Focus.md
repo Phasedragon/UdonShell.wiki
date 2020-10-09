@@ -1,6 +1,6 @@
 Focus is a function used to specify a player or group of players and remember them for later use.
 
-Once you have chosen your focus, you can recall them by using the @f shortcut in any [target](https://github.com/Phasedragon/VTools/wiki/Targets) argument.
+Once you have chosen your focus, you can recall them by using the @f shortcut in any [target](https://github.com/Phasedragon/UdonShell/wiki/Targets) argument.
 
 example: `focus [distance:@e:10]` will focus all players within 10 meters radius of yourself
 
