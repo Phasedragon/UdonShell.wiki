@@ -1,4 +1,4 @@
-A target is an [argument](https://github.com/Phasedragon/VTools/wiki/Arguments) used to define who a command is targetting. This can be either a specific player or a group of players.
+A target is an [argument](https://github.com/Phasedragon/UdonShell/wiki/Arguments) used to define who a command is targetting. This can be either a specific player or a group of players.
 
 * Any player name, not case sensitive, can be partial
 
@@ -14,9 +14,9 @@ A target is an [argument](https://github.com/Phasedragon/VTools/wiki/Arguments) 
 
 * `@O` all ops
 
-* `@F` [focused players](https://github.com/Phasedragon/VTools/wiki/Focus)
+* `@F` [focused players](https://github.com/Phasedragon/UdonShell/wiki/Focus)
 
-* [Target Selectors](https://github.com/Phasedragon/VTools/wiki/Target-Selectors)
+* [Target Selectors](https://github.com/Phasedragon/UdonShell/wiki/Target-Selectors)
 
 
 ***
@@ -35,7 +35,7 @@ If you want to target people only if they belong to multiple specific groups, yo
 
 
 ***
-In the case of defining a target, @s refers to the person executing the command. Unlike when defining a [vector](https://github.com/Phasedragon/VTools/wiki/Vectors) it is functionally identical to @e when defining a target.
+In the case of defining a target, @s refers to the person executing the command. Unlike when defining a [vector](https://github.com/Phasedragon/UdonShell/wiki/Vectors) it is functionally identical to @e when defining a target.
 
 `tp @s red` will teleport you to the red location
 
