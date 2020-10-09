@@ -45,3 +45,15 @@ then if you execute `repel` it will push away all players within 5 meters of you
 ***
 
 Aliases cannot contain other aliases. `setalias command jump velocity stooges 0,5,0` would not work because it contains the stooges alias.
+
+***
+
+Command aliases can contain replacement tags. Replacement tags are a dollar sign followed by a number `$1 $2 $3`. They allow you to create aliases with arguments.
+
+Example: `setalias command print foo$1`
+
+then if you call the function `foo bar`, the `$1` will be replaced with `bar`. You can have multiple occurrences of the same replacement tag and you can have multiple different replacement tags.
+
+Example: `setalias command add3 print $1+$2+$3+$1`
+
+This alias has 3 different replacement tags, so it must be called with 3 arguments. `add3 5 7 4` will unpack into `print 5+7+4+5`
