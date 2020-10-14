@@ -4,6 +4,8 @@
 
 * Added Profiles, which are text files that contain information about how a player should be treated.
 
+* Removed ban list and op list, replaced with profiles
+
 * Ping command
 
 * History lookup with ctrl-R in terminal and dedicated button in GUI
