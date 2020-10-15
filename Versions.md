@@ -18,6 +18,9 @@
 
 * Added category tabs to GUI
 
+* Changed name sanitization. It no longer converts everything to question marks, it now converts special characters to a number surrounded by single quotes. For example a space is '32'
+
+* When defining players in the editor, you can now safely include sanitized names because sanitization preserves all information
 
 ### V0.7.1 August 26th
 
