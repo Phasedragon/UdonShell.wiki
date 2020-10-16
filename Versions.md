@@ -6,7 +6,9 @@
 
 * Removed ban list and op list, replaced with profiles
 
-* Ping command
+* Set and send commands have changed to include the name of the udonbehaviour you are affecting. For example `send noclip.enable`
+
+* Added Ping command which allows you to ping specific players and get a response back from them so that you know everything is functional
 
 * Fixed bug where noclip flying tried to maintain Y position even after a teleport
 
