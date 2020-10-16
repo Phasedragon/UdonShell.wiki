@@ -10,7 +10,7 @@
 
 * Fixed bug where noclip flying tried to maintain Y position even after a teleport
 
-* History lookup with ctrl-R in terminal and dedicated button in GUI
+* History lookup with ctrl-R in terminal and dedicated history button in GUI
 
 * Noclip can be toggled by double tapping jump
 
