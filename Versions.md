@@ -4,6 +4,8 @@
 
 * Added Profiles, which are text files that contain information about how a player should be treated.
 
+* Added Command trigger and command interactable, which are scripts that provide a dropdown-based way to attach commands to objects. These can be triggered by events such as onplayerentertrigger, interact, and more. 
+
 * Removed ban list and op list, replaced with profiles
 
 * Set and send commands have changed to include the name of the udonbehaviour you are affecting. For example `send noclip.enable`
