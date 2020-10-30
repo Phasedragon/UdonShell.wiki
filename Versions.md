@@ -24,6 +24,8 @@
 
 * Added category tabs to GUI
 
+* Added acceleration and hoverdistance to noclip
+
 * Changed name sanitization. It no longer converts everything to question marks, it now converts special characters to a number surrounded by single quotes. For example a space is '32'
 
 * When defining players in the editor, you can now safely include sanitized names because sanitization preserves all information
