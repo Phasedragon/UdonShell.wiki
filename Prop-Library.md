@@ -19,7 +19,7 @@ If an object is a direct child of the prop and it is named "Gun" then it will be
 If an object is a direct child of the prop and it is named "SourceTransform" then it will look in the children of that object for a particle system named "SourceParticle" and audiosources named "ShootAudio" and "EmptyShootAudio". Those particle systems and audio sources will be played whenever the gun is shot.
 
 ### HitTransform
-If an object is a direct child of the prop and it is named "HitTransform" then it will look in the children of that object for a particle system named "HitParticle", audiosources named "BodyHitAudio" and "GroundHitAudio", and a line renderer named "LineRenderer". Those particle systems and audio sources will be played whenever the gun is shot. The line renderer will be placed in the appropriate location and it's color will be interpolated to transparent.
+If an object is a direct child of the prop and it is named "HitTransform" then it will look in the children of that object for a particle system named "HitParticle", audiosources named "BodyHitAudio" and "GroundHitAudio", and a line renderer named "LineRenderer". Those particle systems and audio sources will be played whenever the gun is shot. The HitTransform and The line renderer will be placed in the appropriate location and it's color will be interpolated to transparent.
 
 
 ## Children of Animator keywords
