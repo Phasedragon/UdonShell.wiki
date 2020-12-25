@@ -67,13 +67,13 @@ A float parameter that can be used to modify the speed of the reload animation.
 Some values are read from the animator to define properties
 
 ### shootdelay
-A float that defines the minimum time between shooting. If this property is not included, the default is 1.
+A float parameter that defines the minimum time between shooting. If this property is not included, the default is 1.
 
 ### reloaddelay
-A float that defines the time it takes to reload. If this property is not included, the default is 2.
+A float parameter that defines the time it takes to reload. If this property is not included, the default is 2.
 
 ### maxammo
-A float that defines the max ammo of the gun. If this property is not included, the default is 6.
+A float parameter that defines the max ammo of the gun. If this property is not included, the default is 6.
 
 
 ## Prop parameters
