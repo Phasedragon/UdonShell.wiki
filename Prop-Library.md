@@ -2,13 +2,13 @@ The prop library is a system that allows you to spawn up to 128 pickups from a p
 
 
 ## Direct child name keywords:
-A prop will look for special keywords in the names of it's direct children
+A prop will look for special keywords in the names of it's direct children.
 
 ### Animator
-If an object of this name is a direct child of the template, then it will
+If an object of this name is a direct child of the template, then it will write special parameters to this animator. See the animator section for more details.
 
 ### Grip
-If an object is a direct child of the template and it is named "Grip" then it will be slotted into the pickup's grip slot and the pickup will be set to "Grip" orientation mode
+If an object is a direct child of the template and it is named "Grip" then it will be slotted into the pickup's grip slot and the pickup will be set to "Grip" orientation mode.
 
 ### Gun
 If an object is a direct child of the template and it is named "Gun" then it will be slotted into the pickup's grip slot and the pickup will be set to "Gun" orientation mode.
@@ -24,3 +24,57 @@ If an object is a child of the animator and is named "Despawn" then the prop wil
 If an object is a child of the animator and is named "Drop" then the prop will be dropped when this object is enabled.
 
 
+## Animator
+When an animator is added to a prop, the prop will write to these parameters when things happen.
+
+### Trigger
+A trigger parameter that will be triggered whenever the owner presses the trigger while holding the prop
+
+### IsLocal
+A bool parameter that will be true for only the owner and only while it is being held
+
+### Toggle
+A bool parameter that will be toggled whenever the owner presses the trigger while holding the prop. This is backed by a synced bool.
+
+### UseDown
+A bool parameter that will be true while the owner is holding the trigger down.
+
+### Held
+A bool parameter that will be true while the pickup is being held.
+
+### Ammo
+A float parameter that ranges from 0 to 1 that shows how much ammo the weapon has left.
+
+### Shoot
+A trigger parameter that will be triggered when the gun is fired.
+
+### Reload
+A trigger parameter that will be triggered when the gun is reloaded.
+
+### ReloadSpeed
+A float parameter that can be used to modify the speed of the reload animation.
+
+
+## Prop parameters
+These are parameters that can be added to a prop that will change how it behaves. You can add parameters either when spawning the prop, in the prop params field, or afterwards with the setparams command. The format for parameters is ("key":"value","key":"value"). For example, ("ontrigger":"fx party $pos","scale":"2") will make a prop with double scale and play the party FX when it is clicked. "$pos" and "$rot" are replacement tags available to all commands that will be replaced by the position and rotation of the prop.
+
+### Name
+A read-only parameter that is added to every prop, displaying the name of the template used.
+
+### UUID
+A unique ID for use in identifying props when they are being transferred across maps.
+
+### ontrigger
+A command that will be sent by the owner when the trigger is pressed.
+
+### onhit
+A command that will be sent by the owner if the prop is a gun and the gun hits a surface. 
+If you add "$hit" to the command it will be replaced by the position of the gun impact. This only applies to guns that use raycast, not particles.
+
+### onplayershot
+A command that will be sent by the owner to the person getting shot if the prop is a gun and the gun hits a player.
+
+### scale
+Custom scale of the prop. If a single number is provided, that number will be used for all 3 axes. If you want to specify axes individually, you can specify each axis separated by a comma. This is a modifier on top of the normal scale of the template, so 1 is always the normal scale regardless if the template is scaled to something else normally.
+
+Usage: ("scale":"5") will scale the prop to 5 on each axis. ("scale":"1,5,1") will scale the prop to 5 on just the y axis.
