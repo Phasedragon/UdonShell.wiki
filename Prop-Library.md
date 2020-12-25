@@ -1,5 +1,7 @@
 The prop library is a system that allows you to spawn up to 128 pickups from a pool. Each of these pickups can transform into a number of templates. For example you could make a sword template and then you can spawn up to 128 swords.
 
+Some props can also have extra gun logic. In order for a prop to be identified as a gun, it needs to include at least a sourcetransform or a hittransform, but both are not required. If a HitTransform is not included, it will not do any raycasting as it is assumed that you will use a particle system for everything instead.
+
 
 ## Direct child name keywords
 A prop will look for special keywords in the names of it's direct children.
@@ -8,10 +10,16 @@ A prop will look for special keywords in the names of it's direct children.
 If an object of this name is a direct child of the template, then it will write special parameters to this animator. See the animator section for more details.
 
 ### Grip
-If an object is a direct child of the template and it is named "Grip" then it will be slotted into the pickup's grip slot and the pickup will be set to "Grip" orientation mode.
+If an object is a direct child of the prop and it is named "Grip" then it will be slotted into the pickup's grip slot and the pickup will be set to "Grip" orientation mode.
 
 ### Gun
-If an object is a direct child of the template and it is named "Gun" then it will be slotted into the pickup's grip slot and the pickup will be set to "Gun" orientation mode.
+If an object is a direct child of the prop and it is named "Gun" then it will be slotted into the pickup's grip slot and the pickup will be set to "Gun" orientation mode.
+
+### SourceTransform
+If an object is a direct child of the prop and it is named "SourceTransform" then it will look in the children of that object for a particle system named "SourceParticle" and audiosources named "ShootAudio" and "EmptyShootAudio". Those particle systems and audio sources will be played whenever the gun is shot.
+
+### HitTransform
+If an object is a direct child of the prop and it is named "HitTransform" then it will look in the children of that object for a particle system named "HitParticle", audiosources named "BodyHitAudio" and "GroundHitAudio", and a line renderer named "LineRenderer". Those particle systems and audio sources will be played whenever the gun is shot. The line renderer will be placed in the appropriate location and it's color will be interpolated to transparent.
 
 
 ## Children of Animator keywords
