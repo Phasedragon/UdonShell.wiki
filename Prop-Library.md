@@ -3,7 +3,7 @@ The prop library is a system that allows you to spawn up to 128 pickups from a p
 Some props can also have extra gun logic. In order for a prop to be identified as a gun, it needs to include at least a sourcetransform or a hittransform, but both are not required. If a HitTransform is not included, it will not do any raycasting as it is assumed that you will use a particle system for everything instead.
 
 ## Prop parameters
-These are parameters that can be added to a prop that will change how it behaves. You can add parameters either when spawning the prop, in the prop params field, or afterwards with the setparams command. The format for parameters is ("key":"value","key":"value"). For example, ("ontrigger":"fx party $pos","scale":"2") will make a prop with double scale and play the party FX when it is clicked. "$pos" and "$rot" are replacement tags available to all commands that will be replaced by the position and rotation of the prop.
+These are parameters that can be added to any prop that will change how it behaves. You can add parameters either when spawning the prop, in the prop params field, or afterwards with the setparams command. The format for parameters is ("key":"value","key":"value"). For example, ("ontrigger":"fx party $pos","scale":"2") will make a prop with double scale and play the party FX when it is clicked. "$pos" and "$rot" are replacement tags available to all commands that will be replaced by the position and rotation of the prop.
 
 ### Name
 A read-only parameter that is added to every prop, displaying the name of the template used.
