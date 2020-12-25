@@ -1,7 +1,7 @@
 The prop library is a system that allows you to spawn up to 128 pickups from a pool. Each of these pickups can transform into a number of templates. For example you could make a sword template and then you can spawn up to 128 swords.
 
 
-## Direct child name keywords:
+## Direct child name keywords
 A prop will look for special keywords in the names of it's direct children.
 
 ### Animator
