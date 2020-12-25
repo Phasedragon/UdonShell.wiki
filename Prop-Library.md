@@ -3,7 +3,7 @@ The prop library is a system that allows you to spawn up to 128 pickups from a p
 Some props can also have extra gun logic. In order for a prop to be identified as a gun, it needs to include at least a sourcetransform or a hittransform, but both are not required. If a HitTransform is not included, it will not do any raycasting as it is assumed that you will use a particle system for everything instead.
 
 ## Prop parameters
-These are parameters that can be added to any prop that will change how it behaves. You can add parameters either when spawning the prop, in the prop params field, or afterwards with the setparams command. The format for parameters is ("key":"value","key":"value"). For example, ("ontrigger":"fx party $pos","scale":"2") will make a prop with double scale and play the party FX when it is clicked. "$pos" and "$rot" are replacement tags available to all commands that will be replaced by the position and rotation of the prop.
+These are parameters that can be added to any prop that will change how it behaves. You can add parameters either when spawning the prop, in the prop params field, or afterwards with the setparams command. The format for parameters is "key":"value","key":"value". For example, "ontrigger":"fx party $pos","scale":"2" will make a prop with double scale and play the party FX when it is clicked. "$pos" and "$rot" are replacement tags available to all commands that will be replaced by the position and rotation of the prop.
 
 ### Name
 A read-only parameter that is added to every prop, displaying the name of the template used.
@@ -14,12 +14,12 @@ A unique ID for use in identifying props when they are being transferred across 
 ### scale
 Custom scale of the prop. If a single number is provided, that number will be used for all 3 axes. If you want to specify axes individually, you can specify each axis separated by a comma. This is a modifier on top of the normal scale of the template, so 1 is always the normal scale regardless if the template is scaled to something else normally.
 
-Usage: ("scale":"5") will scale the prop to 5 on each axis. ("scale":"1,5,1") will scale the prop to 5 on just the y axis.
+Usage: "scale":"5" will scale the prop to 5 on each axis. "scale":"1,5,1" will scale the prop to 5 on just the y axis.
 
 ### pocketmask
 Changes the pocketmask of the prop.
 
-Usage: ("pocketmask":"0001") will allow the prop to be attached to your head.
+Usage: "pocketmask":"0001" will allow the prop to be attached to your head.
 
 ### shootdelay
 Changes the shoot delay of the gun.
@@ -33,18 +33,18 @@ Changes the max ammo of the gun.
 ### ontrigger
 A command that will be sent by the owner when the trigger is pressed.
 
-Usage: ("ontrigger":"fx party $pos") will play the party FX at the prop's position
+Usage: "ontrigger":"fx party $pos" will play the party FX at the prop's position
 
 ### onhit
 A command that will be sent by the owner if the prop is a gun and the gun hits a surface. 
 If you add "$hit" to the command it will be replaced by the position of the gun impact. This only applies to guns that use raycast, not particles.
 
-Usage: ("onhit":"fx party $hit") will play the party FX at the point of impact
+Usage: "onhit":"fx party $hit" will play the party FX at the point of impact
 
 ### onplayershot
 A command that will be sent by the owner to the person getting shot if the prop is a gun and the gun hits a player.
 
-Usage: ("onplayershot":"velocity @a 0,5,0") will launch anybody who gets shot by it up at 5 meters per second.
+Usage: "onplayershot":"velocity @a 0,5,0" will launch anybody who gets shot by it up at 5 meters per second.
 
 
 # Setting up templates
