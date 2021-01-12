@@ -129,4 +129,3 @@ A float parameter that defines the number of shots per burst of the gun. If this
 
 ### autofire
 A bool parameter that defines if a gun will automatically shoot the next round if the trigger is still held down. If this property is not included, the gun will be semi-automatic.
-
