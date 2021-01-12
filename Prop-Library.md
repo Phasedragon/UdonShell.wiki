@@ -121,6 +121,9 @@ A float parameter that defines the time it takes to reload. If this property is 
 ### maxammo
 A float parameter that defines the max ammo of the gun. If this property is not included, the default is 6.
 
+### randomangle
+A float parameter that defines the randomized angle of the gunshot. If this property is not included, the gun will be perfectly accurate.
+
 ### burstdelay
 A float parameter that defines the time between bursts of the gun. If this property is not included, the gun will not shoot in bursts.
 
