@@ -120,3 +120,13 @@ A float parameter that defines the time it takes to reload. If this property is 
 
 ### maxammo
 A float parameter that defines the max ammo of the gun. If this property is not included, the default is 6.
+
+### burstdelay
+A float parameter that defines the time between bursts of the gun. If this property is not included, the gun will not shoot in bursts.
+
+### burstcount
+A float parameter that defines the number of shots per burst of the gun. If this property is not included, the gun will not shoot in bursts.
+
+### autofire
+A bool parameter that defines if a gun will automatically shoot the next round if the trigger is still held down.
+
