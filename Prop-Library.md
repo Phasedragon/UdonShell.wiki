@@ -30,6 +30,20 @@ Changes the reload delay of the gun.
 ### maxammo
 Changes the max ammo of the gun.
 
+### audiooneshot
+A bool parameter that tells the gun to use the PlayOneshot() function instead of normal Play(). This is slightly more intensive, but worth it if you need multiple instances of the sound to overlap instead of clip.
+
+Usage: "audiooneshot":"true"
+
+### burstcount
+Changes the burstcount of the gun.
+
+### burstdelay
+Changes the burstdelay of the gun.
+
+### autofire
+Allows the gun to shoot fully automatic.
+
 ### ontrigger
 A command that will be sent by the owner when the trigger is pressed.
 
@@ -37,12 +51,12 @@ Usage: "ontrigger":"fx party $pos" will play the party FX at the prop's position
 
 ### onhit
 A command that will be sent by the owner if the prop is a gun and the gun hits a surface. 
-If you add "$hit" to the command it will be replaced by the position of the gun impact. This only applies to guns that use raycast, not particles.
+If you add "$hit" to the command it will be replaced by the position of the gun impact.
 
 Usage: "onhit":"fx party $hit" will play the party FX at the point of impact
 
 ### onplayershot
-A command that will be sent by the owner to the person getting shot if the prop is a gun and the gun hits a player.
+A command that will be sent by the owner to the person getting shot if the prop is a gun and the gun hits a player. Other players will not receive the command, which means you can do @a to target anyone who was hit by the gun, and @s to target the person who shot it. If you need the local player's position, you can use @L.
 
 Usage: "onplayershot":"velocity @a 0,5,0" will launch anybody who gets shot by it up at 5 meters per second.
 
@@ -76,7 +90,6 @@ If an object is a child of the animator and is named "Despawn" then the prop wil
 
 ### Drop
 If an object is a child of the animator and is named "Drop" then the prop will be dropped when this object is enabled.
-
 
 ## Writing to animator parameters
 When an animator is added to a prop, the prop will write to these parameters when things happen.
@@ -123,6 +136,9 @@ A float parameter that defines the max ammo of the gun. If this property is not 
 
 ### randomangle
 A float parameter that defines the randomized angle of the gunshot. If this property is not included, the gun will be perfectly accurate.
+
+### audiooneshot
+A bool parameter that tells the gun to use the PlayOneshot() function instead of normal Play(). This is slightly more intensive, but worth it if you need multiple instances of the sound to overlap instead of clip.
 
 ### burstcount
 An integer parameter that defines the number of shots per burst of the gun. If this property is not included, the gun will not shoot in bursts.
