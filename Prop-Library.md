@@ -21,6 +21,28 @@ Changes the pocketmask of the prop.
 
 Usage: "pocketmask":"0001" will allow the prop to be attached to your head.
 
+### iskinematic
+Changes the kinematic state of the prop.
+
+Usage: "iskinematic":"true" will make a prop kinematic when it normally wouldn't be
+
+### gravity
+Changes the gravity state of the prop.
+Usage: "gravity":"0.5" will make the prop have half gravity
+
+### mass
+Changes the mass of the prop.
+
+### drag
+Changes the drag of the prop.
+
+### angulardrag
+Changes the angular drag of the prop.
+
+### disablepickup
+If set to true, the pickup will only be grabbable by people who have op.
+Usage: "disablepickup":"true"
+
 ### shootdelay
 Changes the shoot delay of the gun.
 
