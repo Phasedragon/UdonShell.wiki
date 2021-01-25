@@ -39,10 +39,6 @@ Changes the drag of the prop.
 ### angulardrag
 Changes the angular drag of the prop.
 
-### disablepickup
-If set to true, the pickup will only be grabbable by people who have op.
-Usage: "disablepickup":"true"
-
 ### shootdelay
 Changes the shoot delay of the gun.
 
