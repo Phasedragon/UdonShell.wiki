@@ -26,6 +26,11 @@ Changes the kinematic state of the prop.
 
 Usage: "iskinematic":"true" will make a prop kinematic when it normally wouldn't be
 
+### pickupable
+Changes whether or not the prop is pickupable. Enabling propdebugger will allow you to bypass this and grab all props.
+
+Usage: "pickupable":"false" will make it so a prop can't be picked up
+
 ### gravity
 Changes the gravity state of the prop.
 Usage: "gravity":"0.5" will make the prop have half gravity
