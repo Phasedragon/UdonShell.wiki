@@ -4,9 +4,9 @@ A vector is an [argument](https://github.com/Phasedragon/VTools/wiki/Arguments) 
 
 * Any location, such as red, green, or blue. use help locations to get a full list
 
-* `@S` self
+* `@S` the person who executed the command
 
-* `@E` the person who executed the command
+* '@L' local player
 
 * `@M` master
 
