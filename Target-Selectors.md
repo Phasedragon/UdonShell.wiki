@@ -8,7 +8,7 @@ example: `tp [distance:@e:5] red` will teleport all players within 5 meters of y
 
 * `[exact:(Playername)]` 
 
-selects a player only if the name matches exactly, as opposed to the normal method which will automatically guess based on partial entries. This is useful for if you need triggers to only fire for specific people and 
+selects a player only if the name matches exactly, as opposed to the normal method which will automatically guess based on partial entries. This is useful for if you need triggers to only fire for specific people
 
 example: `[exact:phasedragon]`
 
