@@ -4,13 +4,11 @@ A target is an [argument](https://github.com/Phasedragon/UdonShell/wiki/Argument
 
 * `@A` all players in the instance
 
-* `@S` self
-
-* `@E` the person who executed the command
+* `@S` the person who executed the command
 
 * `@M` master
 
-* `@L` late joiners
+* `@L` local player
 
 * `@O` all ops
 
