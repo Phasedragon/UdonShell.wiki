@@ -21,9 +21,9 @@ A target is an [argument](https://github.com/Phasedragon/UdonShell/wiki/Argument
 
 Multiple targets can be added or subtracted together in order to fine tune exactly who you want to target.
 
-`@a-@e` selects everyone in the instance except the player executing the command
+`@a-@s` selects everyone in the instance except the player executing the command
 
-`@m+@e` selects the master and the player executing the command
+`@m+@s` selects the master and the player executing the command
 
 ***
 
@@ -33,8 +33,4 @@ If you want to target people only if they belong to multiple specific groups, yo
 
 
 ***
-In the case of defining a target, @s refers to the person executing the command. Unlike when defining a [vector](https://github.com/Phasedragon/UdonShell/wiki/Vectors) it is functionally identical to @e when defining a target.
-
-`tp @s red` will teleport you to the red location
-
-`tp @e red` will also teleport you to the red location
+Note that at one point, the executor of the command was targeted with @e instead of @s. Some documentation may still reflect that. @e is still a valid way of targeting the executor of the command but it does not retain the functionality of referring to the local player.
