@@ -6,7 +6,7 @@ A vector is an [argument](https://github.com/Phasedragon/VTools/wiki/Arguments) 
 
 * `@S` the person who executed the command
 
-* '@L' local player
+* `@L` local player
 
 * `@M` master
 
