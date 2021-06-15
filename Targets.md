@@ -33,4 +33,4 @@ If you want to target people only if they belong to multiple specific groups, yo
 
 
 ***
-Note that at one point, the executor of the command was targeted with @e instead of @s. Some documentation may still reflect that. @e is still a valid way of targeting the executor of the command but it does not retain the functionality of referring to the local player.
+Note that at one point, the executor of the command was targeted with @e instead of @s. Some documentation may still reflect that. @e is still a valid way of targeting the executor of the command but it does not retain the functionality of referring to the local player. For that you should use @L
