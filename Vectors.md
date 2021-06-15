@@ -41,8 +41,6 @@ will teleport everyone to 5 meters above the red location.
 
 will teleport yourself to the half way point between red and blue.
 
-`velocity 
-
 ***
 Space modifiers can be used to define the space that raw coordinates work within.
 
