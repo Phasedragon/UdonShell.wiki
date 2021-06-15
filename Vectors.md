@@ -14,19 +14,6 @@ A vector is an [argument](https://github.com/Phasedragon/VTools/wiki/Arguments) 
 
 ***
 
-note that in the case of defining a vector, @s is referring to each person who is receiving the command individually. That means the command
-
-`teleport @a @s`
-
-will not change anything, because every player will simply be teleported back to themselves. If you want to refer to the person executing the command, use @e. For example executing the command
-
-`teleport @a @e`
-
-will correctly teleport everyone to you.
-
-
-***
-
 Vectors can be constructed in more detail using math. All mathematical operations are conducted **left to right** but can be further controlled using parentheses.
 
 Between two vectors, the following operations are available:
