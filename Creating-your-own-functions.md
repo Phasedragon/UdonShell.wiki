@@ -12,4 +12,4 @@ If you want to create your own functions from scratch, you'll have to dig into t
 
 1. Find the "FunctionLibrary" function and scroll all the way to the bottom
 
-![](https://imgur.com/a/KxqmqNU)
+![wow](https://imgur.com/a/KxqmqNU)
