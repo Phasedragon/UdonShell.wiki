@@ -55,3 +55,6 @@ Commands can be preceded by [command selectors](https://github.com/Phasedragon/U
 * whisper ([target](https://github.com/Phasedragon/UdonShell/wiki/Targets))
 
 * [FX](https://github.com/Phasedragon/UdonShell/wiki/FX-Function) (EffectID) (Position) (Rotation)
+
+
+If you want to add your own functions, see documentation [here](https://github.com/Phasedragon/UdonShell/wiki/Adding-new-functions)
