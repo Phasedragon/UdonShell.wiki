@@ -11,10 +11,6 @@ Aliases can be defined in two ways, either through the editor or ingame. Note th
 
 ***
 
-Aliases set in editor can be a way of getting around the vrchat string syncing limit. Normally you can only have commands that are a few dozen characters long. But if you use an alias set through the editor, it can be nearly as long as you want.
-
-***
-
 `setalias (type) (aliasname) (aliascontents)`
 
 * type refers to the type of alias you want to set, as seen above
