@@ -79,10 +79,37 @@ If you add "$hit" to the command it will be replaced by the position of the gun 
 Usage: "onhit":"fx party $hit" will play the party FX at the point of impact
 
 ### onplayershot
-A command that will be sent by the owner to the person getting shot if the prop is a gun and the gun hits a player. Other players will not receive the command, which means you can do @a to target anyone who was hit by the gun, and @s to target the person who shot it. If you need the local player's position, you can use @L.
+A command that will be sent when a player is shot by a gun. You can use $player to identify the player who has been shot. The command executor is the person holding the gun
 
-Usage: "onplayershot":"velocity @a 0,5,0" will launch anybody who gets shot by it up at 5 meters per second.
+Usage: "onplayershot":"velocity $player 0,5,0" will launch anybody who gets shot by it up at 5 meters per second.
 
+# Prop command replacement tags
+
+When you give a command to a prop, you can use replacement tags to inject some information into the command.
+
+## $pos
+
+The position of the prop. `"ontrigger":"fx party $pos"` will make a party happen at this prop.
+
+## $rot
+
+The rotation of the prop, as euler angles. `"ontrigger":"fx party $pos 1 1 $rot"` will make a party happen at this prop and the rotation will match it as well.
+
+## $propindex
+
+This is the index of the prop within the prop library. You can use this in commands to refer back to the same prop. For example, `"ontrigger":"removeprop $propindex"` will make this prop remove itself when it has been clicked
+
+## $forward
+
+The forward axis of the prop. Can be used similarly to $rot but with different use cases. `"ontrigger":"velocity @s $forward"` will launch the player in the direction that the prop is facing.
+
+## $hit
+
+If this prop is a gun, then $hit can be used in any gun-related trigger. This is the position that the hit landed. `"onhit":"fx party $hit"` will make a party at the location that the gun has been shot.
+
+## $player
+
+This is used in any trigger that involved a player. OnPlayerShot and OnPlayerTriggerEnter are some examples. "onplayertriggerenter":"message @a $player has touched the prop!"` will make a message appear on everyone's screen that says the player's name. This name is sanitized, so any special characters will be replaced. _ will be replaced with '95'
 
 # Setting up templates
 
