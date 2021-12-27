@@ -29,7 +29,7 @@ Multiple targets can be added or subtracted together in order to fine tune exact
 
 If you want to target people only if they belong to multiple specific groups, you can use `&`
 
-`@o&[distance:@e:5]` selects ops that are also within 5 meters
+`@o&[distance:@s:5]` selects ops that are also within 5 meters
 
 
 ***
