@@ -1,4 +1,4 @@
-This is a list of all available functions. 
+This is a list of some available functions. 
 
 Capitalization does not matter. 
 
