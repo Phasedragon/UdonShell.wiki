@@ -38,7 +38,7 @@ example: `setalias vector random (r-10:10,0,r-10:10)`
 
 then if you execute `tp @a random` everyone will teleport to a random position within a 20x20 meter square
 
-example: `setalias command repel velocity [distance:@e:5]-@e @s-@e*5+0,5,0`
+example: `setalias command repel velocity [distance:@s:5]-@s @l-@s*5+0,5,0`
 
 then if you execute `repel` it will push away all players within 5 meters of you
 
