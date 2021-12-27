@@ -18,12 +18,6 @@ Commands can be preceded by [command selectors](https://github.com/Phasedragon/U
 
 * undo ([target](https://github.com/Phasedragon/UdonShell/wiki/Targets))
 
-* runspeed ([target](https://github.com/Phasedragon/UdonShell/wiki/Targets)) ([number](https://github.com/Phasedragon/UdonShell/wiki/Numbers))
-
-* jumpimpulse ([target](https://github.com/Phasedragon/UdonShell/wiki/Targets)) ([number](https://github.com/Phasedragon/UdonShell/wiki/Numbers))
-
-* gravity ([target](https://github.com/Phasedragon/UdonShell/wiki/Targets)) ([number](https://github.com/Phasedragon/UdonShell/wiki/Numbers))
-
 * roll ([dice](https://github.com/Phasedragon/UdonShell/wiki/Arguments))
 
 * [send (target) (command)](https://github.com/Phasedragon/UdonShell/wiki/Set-and-Send)
