@@ -22,17 +22,7 @@ Commands can be preceded by [command selectors](https://github.com/Phasedragon/U
 
 * [send (target) (command)](https://github.com/Phasedragon/UdonShell/wiki/Set-and-Send)
 
-* [send (command)](https://github.com/Phasedragon/UdonShell/wiki/Set-and-Send)
-
 * [set (target) (variable) (value)](https://github.com/Phasedragon/UdonShell/wiki/Set-and-Send)
-
-* [set (variable) (value)](https://github.com/Phasedragon/UdonShell/wiki/Set-and-Send)
-
-* logcolor ([color](](https://github.com/Phasedragon/UdonShell/wiki/Arguments)))
-
-* paralyze ([target](https://github.com/Phasedragon/UdonShell/wiki/Targets))
-
-* unparalyze ([target](https://github.com/Phasedragon/UdonShell/wiki/Targets))
 
 * ban ([target](https://github.com/Phasedragon/UdonShell/wiki/Targets))
 
@@ -43,10 +33,6 @@ Commands can be preceded by [command selectors](https://github.com/Phasedragon/U
 * [setalias](https://github.com/Phasedragon/UdonShell/wiki/Aliases) (aliastype) (aliasname) (aliascontents)
 
 * [focus](https://github.com/Phasedragon/UdonShell/wiki/Focus) ([target](https://github.com/Phasedragon/UdonShell/wiki/Targets))
-
-* broadcast
-
-* whisper ([target](https://github.com/Phasedragon/UdonShell/wiki/Targets))
 
 * [FX](https://github.com/Phasedragon/UdonShell/wiki/FX-Function) (EffectID) (Position) (Rotation)
 
