@@ -28,7 +28,7 @@ If you want to present a custom name to an argument that will be displayed when 
 
 If you want to make some arguments optional, you can add a combination of `lessthan` and `default` to the argument format. `type:target/lessthan:2/default:@s` means that if the user sends a command with less than 2 words (this includes the function itself) then it will use `@s` instead.
 
-If you want the user to input strings with spaces, you can add `/overflow` to the argument format. This makes it possible to do a command like `
+If you want the user to input strings with spaces, you can add `/overflow` to the argument format. This makes it possible to do a command like `message @a wow this is a complete sentence!`. However, be aware that overflow can only be added to the last argument in the command.
 
 ## Types of arguments
 
