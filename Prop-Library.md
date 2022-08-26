@@ -14,23 +14,34 @@ These are parameters that can be added to any prop that will change how it behav
 | iskinematic | Bool | Changes the kinematic state of the prop, which means whether or not it is affected by physics. Enabling this will cause it to float.|
 | pickupable | Bool | Changes whether or not the prop is pickupable|
 | gravity | Bool | Changes whether or not the prop is affected by gravity. |
+| DropOnTP | Bool | Setting this to true will cause the player to drop this prop if they ever get teleported. Good for capture the flag! |
 | mass | Float | Changes the mass of the prop. |
 | drag | Float | Changes the drag of the prop. |
 | angulardrag | Float | Changes the angular drag of the prop. |
 | layer | Int | Changes the layer of the prop, which affects what it collides with. By default, all props are on the pickup layer, which is 13. If you want a prop to collide with players, you need to put it on the default layer, which is 0. For example, `"layer":"0"` will allow a prop to collide with players. |
 | cooldown | Float | When set, cooldown prevents the prop from sending commands faster than the specified time. |
+| text | String | If the prop template has a text component on it, then this parameter will allow you to set that text to whatever you want. |
 
 ## Gun Parameters
 Gun parameters behave exactly as regular prop parameters, but only affect guns.
 
 | Parameter | Type | Description |
 | ----------- | ----------- | ----------- |
-| shootdelay | Float | Changes the delay between shots if this is a gun. |
-| reloaddelay | Float | Changes the reload delay if this is a gun. |
-| maxammo | Int | Changes the maximum ammo of the gun. |
-| burstcount | Int | Changes the number of shots fired per trigger pull if this is a gun. |
-| burstdelay | Float | Changes the delay between each shot within a burst if this is a gun. |
-| autofire | Bool | Changes whether or not the gun fires fully automatically |
+| Damage | float | Changes the amount of damage that this gun does. |
+| Type | string | Changes the damage type that this gun does. Must be either `Mundane` or `Magical` |
+| Element | string | Changes the damage element that this gun does. |
+| ShootDelay | Float | Changes the delay between shots if this is a gun. |
+| ChargeTime | Float | Changes how long it takes to charge up the gun before it's able to shoot.|
+| Range | Float | Changes how far this gun shoots. |
+| RandomAngle | Curve | Changes the random spread angle that this gun shoots at.|
+| ReloadDelay | Float | Changes the reload delay if this is a gun. |
+| MaxAmmo | Int | Changes the maximum ammo of the gun. |
+| BurstCount | Int | Changes the number of shots fired per trigger pull if this is a gun. |
+| BurstDelay | Float | Changes the delay between each shot within a burst if this is a gun. |
+| AutoFire | Bool | Changes whether or not the gun fires fully automatically. |
+| RequireTwoHands | Bool | Changes whether or not this gun requires two hands to shoot. |
+| RequireMagicUser | Bool | Changes whether or not this gun requires magic to shoot. |
+
 
 ## Command parameters
 
