@@ -12,4 +12,6 @@ Commands are made up of one or more [functions](https://github.com/Phasedragon/U
 
 [Sequences](https://github.com/Phasedragon/UdonShell/wiki/Sequences)
 
+[Prop Library](https://github.com/Phasedragon/UdonShell/wiki/Prop-Library)
+
 [Aliases](https://github.com/Phasedragon/UdonShell/wiki/Aliases)
